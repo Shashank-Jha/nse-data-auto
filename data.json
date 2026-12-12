@@ -1,310 +1,427 @@
 {
-    "last_updated": "2026-12-11 07:47:56",
+    "last_updated": "2026-12-12 07:51:36",
     "stocks": [
         {
-            "Symbol": "TRIDENT",
-            "Price (\u20b9)": 26.59,
-            "50 DMA": 22.98,
-            "100 DMA": 23.62,
-            "200 DMA": 24.17,
-            "Dist from 200 DMA": "10.02%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
             "Symbol": "PCJEWELLER",
-            "Price (\u20b9)": 14.14,
-            "50 DMA": 15.03,
-            "100 DMA": 13.04,
-            "200 DMA": 11.07,
-            "Dist from 200 DMA": "27.74%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "OLAELEC",
-            "Price (\u20b9)": 33.75,
-            "50 DMA": 33.75,
-            "100 DMA": 36.14,
-            "200 DMA": 35.66,
-            "Dist from 200 DMA": "-5.36%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "IDEA",
-            "Price (\u20b9)": 11.65,
-            "50 DMA": 12.28,
-            "100 DMA": 13.11,
-            "200 DMA": 12.48,
-            "Dist from 200 DMA": "-6.62%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "SAIL",
-            "Price (\u20b9)": 157.32,
-            "50 DMA": 167.76,
-            "100 DMA": 171.54,
-            "200 DMA": 171.16,
-            "Dist from 200 DMA": "-8.09%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "YESBANK",
-            "Price (\u20b9)": 18.17,
-            "50 DMA": 17.9,
-            "100 DMA": 20.31,
-            "200 DMA": 20.89,
-            "Dist from 200 DMA": "-13.02%",
+            "Price (\u20b9)": 15.03,
+            "50 DMA": 15.02,
+            "100 DMA": 12.99,
+            "200 DMA": 11.05,
+            "Dist from 200 DMA": "36.04%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
             "Symbol": "SWIGGY",
-            "Price (\u20b9)": 216.2,
-            "50 DMA": 200.62,
-            "100 DMA": 238.67,
-            "200 DMA": 255.1,
-            "Dist from 200 DMA": "-15.25%",
+            "Price (\u20b9)": 192.8,
+            "50 DMA": 201.41,
+            "100 DMA": 239.28,
+            "200 DMA": 255.67,
+            "Dist from 200 DMA": "-24.59%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "ADANIPOWER",
-            "Price (\u20b9)": 188.45,
-            "50 DMA": 197.29,
-            "100 DMA": 202.65,
-            "200 DMA": 199.85,
-            "Dist from 200 DMA": "-5.7%",
+            "Symbol": "IDEA",
+            "Price (\u20b9)": 11.81,
+            "50 DMA": 12.32,
+            "100 DMA": 13.13,
+            "200 DMA": 12.48,
+            "Dist from 200 DMA": "-5.33%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "CENTRALBK",
-            "Price (\u20b9)": 35.68,
-            "50 DMA": 31.49,
-            "100 DMA": 31.27,
-            "200 DMA": 32.6,
-            "Dist from 200 DMA": "9.45%",
+            "Symbol": "OLAELEC",
+            "Price (\u20b9)": 33.81,
+            "50 DMA": 33.83,
+            "100 DMA": 36.2,
+            "200 DMA": 35.63,
+            "Dist from 200 DMA": "-5.12%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "YESBANK",
+            "Price (\u20b9)": 18.07,
+            "50 DMA": 17.96,
+            "100 DMA": 20.37,
+            "200 DMA": 20.9,
+            "Dist from 200 DMA": "-13.56%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "PATELENG",
+            "Price (\u20b9)": 24.26,
+            "50 DMA": 24.64,
+            "100 DMA": 26.27,
+            "200 DMA": 27.07,
+            "Dist from 200 DMA": "-10.39%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "SAIL",
+            "Price (\u20b9)": 158.74,
+            "50 DMA": 168.25,
+            "100 DMA": 171.58,
+            "200 DMA": 171.15,
+            "Dist from 200 DMA": "-7.25%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "TRIDENT",
+            "Price (\u20b9)": 27.9,
+            "50 DMA": 22.9,
+            "100 DMA": 23.61,
+            "200 DMA": 24.16,
+            "Dist from 200 DMA": "15.46%",
             "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "EPACKPEB",
-            "Price (\u20b9)": 211.65,
-            "50 DMA": 220.14,
-            "100 DMA": 229.87,
-            "200 DMA": 214.61,
-            "Dist from 200 DMA": "-1.38%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "QUICKHEAL",
-            "Price (\u20b9)": 226.77,
-            "50 DMA": 150.7,
-            "100 DMA": 150.06,
-            "200 DMA": 160.43,
-            "Dist from 200 DMA": "41.35%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "MOTHERSON",
-            "Price (\u20b9)": 167.59,
-            "50 DMA": 161.64,
-            "100 DMA": 161.11,
-            "200 DMA": 145.85,
-            "Dist from 200 DMA": "14.9%",
-            "CAR Signal": "AVOID (CAR Falling)"
         },
         {
             "Symbol": "TATSILV",
-            "Price (\u20b9)": 14.6,
-            "50 DMA": 17.92,
+            "Price (\u20b9)": 15.14,
+            "50 DMA": 17.93,
             "100 DMA": 20.04,
             "200 DMA": 21.85,
-            "Dist from 200 DMA": "-33.19%",
+            "Dist from 200 DMA": "-30.72%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "HIMATSEIDE",
-            "Price (\u20b9)": 68.3,
-            "50 DMA": 59.47,
-            "100 DMA": 66.43,
-            "200 DMA": 75.87,
-            "Dist from 200 DMA": "-9.98%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "NITCO",
-            "Price (\u20b9)": 77.36,
-            "50 DMA": 79.61,
-            "100 DMA": 88.18,
-            "200 DMA": 90.08,
-            "Dist from 200 DMA": "-14.12%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "SEPC",
-            "Price (\u20b9)": 3.87,
-            "50 DMA": 4.9,
-            "100 DMA": 5.29,
-            "200 DMA": 6.11,
-            "Dist from 200 DMA": "-36.65%",
+            "Symbol": "HPL",
+            "Price (\u20b9)": 288.4,
+            "50 DMA": 251.02,
+            "100 DMA": 281.96,
+            "200 DMA": 312.1,
+            "Dist from 200 DMA": "-7.59%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
             "Symbol": "SUZLON",
-            "Price (\u20b9)": 33.94,
-            "50 DMA": 37.44,
-            "100 DMA": 42.05,
-            "200 DMA": 46.24,
-            "Dist from 200 DMA": "-26.6%",
+            "Price (\u20b9)": 34.39,
+            "50 DMA": 37.55,
+            "100 DMA": 42.24,
+            "200 DMA": 46.3,
+            "Dist from 200 DMA": "-25.72%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "ETERNAL",
-            "Price (\u20b9)": 406.15,
-            "50 DMA": 349.55,
-            "100 DMA": 333.69,
-            "200 DMA": 292.7,
-            "Dist from 200 DMA": "38.76%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "IRB",
-            "Price (\u20b9)": 16.12,
-            "50 DMA": 17.16,
-            "100 DMA": 18.17,
-            "200 DMA": 19.54,
-            "Dist from 200 DMA": "-17.5%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "SAGILITY",
-            "Price (\u20b9)": 44.57,
-            "50 DMA": 44.4,
-            "100 DMA": 44.18,
-            "200 DMA": 42.5,
-            "Dist from 200 DMA": "4.87%",
+            "Symbol": "HIKAL",
+            "Price (\u20b9)": 231.24,
+            "50 DMA": 218.36,
+            "100 DMA": 219.27,
+            "200 DMA": 207.01,
+            "Dist from 200 DMA": "11.7%",
             "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "CANBK",
-            "Price (\u20b9)": 134.4,
-            "50 DMA": 125.57,
-            "100 DMA": 126.2,
-            "200 DMA": 129.08,
-            "Dist from 200 DMA": "4.13%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "KEC",
-            "Price (\u20b9)": 315.65,
-            "50 DMA": 329.41,
-            "100 DMA": 381.29,
-            "200 DMA": 456.33,
-            "Dist from 200 DMA": "-30.83%",
-            "CAR Signal": "AVOID (CAR Falling)"
         },
         {
             "Symbol": "JPPOWER",
-            "Price (\u20b9)": 12.71,
-            "50 DMA": 13.78,
-            "100 DMA": 15.34,
-            "200 DMA": 16.3,
-            "Dist from 200 DMA": "-22.02%",
+            "Price (\u20b9)": 12.83,
+            "50 DMA": 13.83,
+            "100 DMA": 15.38,
+            "200 DMA": 16.31,
+            "Dist from 200 DMA": "-21.34%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "PNB",
-            "Price (\u20b9)": 149.4,
-            "50 DMA": 132.11,
-            "100 DMA": 123.62,
-            "200 DMA": 115.7,
-            "Dist from 200 DMA": "29.12%",
+            "Symbol": "QUICKHEAL",
+            "Price (\u20b9)": 224.65,
+            "50 DMA": 149.03,
+            "100 DMA": 149.42,
+            "200 DMA": 160.24,
+            "Dist from 200 DMA": "40.2%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "UCOBANK",
-            "Price (\u20b9)": 24.17,
-            "50 DMA": 23.7,
-            "100 DMA": 24.51,
-            "200 DMA": 25.26,
-            "Dist from 200 DMA": "-4.32%",
+            "Symbol": "KWIL",
+            "Price (\u20b9)": 40.25,
+            "50 DMA": 38.92,
+            "100 DMA": 38.82,
+            "200 DMA": 33.79,
+            "Dist from 200 DMA": "19.1%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
             "Symbol": "UJJIVANSFB",
-            "Price (\u20b9)": 52.03,
-            "50 DMA": 59.61,
+            "Price (\u20b9)": 52.22,
+            "50 DMA": 59.62,
             "100 DMA": 63.83,
             "200 DMA": 60.52,
-            "Dist from 200 DMA": "-14.03%",
+            "Dist from 200 DMA": "-13.72%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "HDFCBANK",
-            "Price (\u20b9)": 866.45,
-            "50 DMA": 771.31,
-            "100 DMA": 749.72,
-            "200 DMA": 769.33,
-            "Dist from 200 DMA": "12.62%",
+            "Symbol": "DCW",
+            "Price (\u20b9)": 48.81,
+            "50 DMA": 45.65,
+            "100 DMA": 45.84,
+            "200 DMA": 46.04,
+            "Dist from 200 DMA": "6.02%",
             "CAR Signal": "BUY (CAR Rising)"
         },
         {
-            "Symbol": "TATASTEEL",
-            "Price (\u20b9)": 160.95,
-            "50 DMA": 173.33,
-            "100 DMA": 179.8,
-            "200 DMA": 189.33,
-            "Dist from 200 DMA": "-14.99%",
+            "Symbol": "HDFCBANK",
+            "Price (\u20b9)": 854.0,
+            "50 DMA": 768.36,
+            "100 DMA": 749.25,
+            "200 DMA": 769.55,
+            "Dist from 200 DMA": "10.97%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "TMPV",
+            "Price (\u20b9)": 258.0,
+            "50 DMA": 273.27,
+            "100 DMA": 297.36,
+            "200 DMA": 323.68,
+            "Dist from 200 DMA": "-20.29%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "SADHNANIQ",
-            "Price (\u20b9)": 2.49,
-            "50 DMA": 2.4,
-            "100 DMA": 2.62,
-            "200 DMA": 2.43,
-            "Dist from 200 DMA": "2.33%",
+            "Symbol": "ADANIPOWER",
+            "Price (\u20b9)": 189.5,
+            "50 DMA": 197.44,
+            "100 DMA": 202.91,
+            "200 DMA": 199.63,
+            "Dist from 200 DMA": "-5.07%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "MAHABANK",
-            "Price (\u20b9)": 104.62,
-            "50 DMA": 88.46,
-            "100 DMA": 85.01,
-            "200 DMA": 80.62,
-            "Dist from 200 DMA": "29.77%",
-            "CAR Signal": "Short History"
+            "Symbol": "CANBK",
+            "Price (\u20b9)": 135.8,
+            "50 DMA": 125.3,
+            "100 DMA": 126.1,
+            "200 DMA": 129.12,
+            "Dist from 200 DMA": "5.17%",
+            "CAR Signal": "BUY (CAR Rising)"
         },
         {
-            "Symbol": "IOB",
-            "Price (\u20b9)": 31.14,
-            "50 DMA": 30.62,
-            "100 DMA": 31.95,
-            "200 DMA": 33.02,
-            "Dist from 200 DMA": "-5.7%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "SAKSOFT",
-            "Price (\u20b9)": 165.04,
-            "50 DMA": 134.44,
-            "100 DMA": 146.45,
-            "200 DMA": 145.02,
-            "Dist from 200 DMA": "13.8%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "RELIANCE",
-            "Price (\u20b9)": 1284.5,
-            "50 DMA": 1273.07,
-            "100 DMA": 1280.35,
-            "200 DMA": 1314.3,
-            "Dist from 200 DMA": "-2.27%",
-            "CAR Signal": "AVOID (CAR Falling)"
+            "Symbol": "PNB",
+            "Price (\u20b9)": 151.18,
+            "50 DMA": 131.38,
+            "100 DMA": 123.18,
+            "200 DMA": 115.56,
+            "Dist from 200 DMA": "30.82%",
+            "CAR Signal": "BUY (CAR Rising)"
         },
         {
             "Symbol": "FILATFASH",
-            "Price (\u20b9)": 0.18,
+            "Price (\u20b9)": 0.17,
             "50 DMA": 0.17,
             "100 DMA": 0.17,
             "200 DMA": 0.19,
-            "Dist from 200 DMA": "-7.07%",
+            "Dist from 200 DMA": "-12.21%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "ASHOKLEY",
+            "Price (\u20b9)": 148.85,
+            "50 DMA": 152.99,
+            "100 DMA": 159.42,
+            "200 DMA": 162.02,
+            "Dist from 200 DMA": "-8.13%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "SYNCOMF",
+            "Price (\u20b9)": 27.24,
+            "50 DMA": 23.0,
+            "100 DMA": 19.78,
+            "200 DMA": 16.6,
+            "Dist from 200 DMA": "64.08%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "GMRAIRPORT",
+            "Price (\u20b9)": 97.43,
+            "50 DMA": 95.4,
+            "100 DMA": 98.48,
+            "200 DMA": 99.0,
+            "Dist from 200 DMA": "-1.58%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "BANCOINDIA",
+            "Price (\u20b9)": 695.55,
+            "50 DMA": 636.37,
+            "100 DMA": 628.34,
+            "200 DMA": 619.57,
+            "Dist from 200 DMA": "12.26%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "TATASTEEL",
+            "Price (\u20b9)": 162.16,
+            "50 DMA": 173.84,
+            "100 DMA": 180.05,
+            "200 DMA": 189.52,
+            "Dist from 200 DMA": "-14.43%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "INOXWIND",
+            "Price (\u20b9)": 50.66,
+            "50 DMA": 60.88,
+            "100 DMA": 68.14,
+            "200 DMA": 79.04,
+            "Dist from 200 DMA": "-35.9%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "CENTRALBK",
+            "Price (\u20b9)": 35.89,
+            "50 DMA": 31.39,
+            "100 DMA": 31.23,
+            "200 DMA": 32.61,
+            "Dist from 200 DMA": "10.06%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "ETERNAL",
+            "Price (\u20b9)": 406.65,
+            "50 DMA": 348.05,
+            "100 DMA": 332.5,
+            "200 DMA": 292.07,
+            "Dist from 200 DMA": "39.23%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "GROWW",
+            "Price (\u20b9)": 234.09,
+            "50 DMA": 208.01,
+            "100 DMA": 201.49,
+            "200 DMA": 194.31,
+            "Dist from 200 DMA": "20.47%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "MAHABANK",
+            "Price (\u20b9)": 105.44,
+            "50 DMA": 87.98,
+            "100 DMA": 84.76,
+            "200 DMA": 80.43,
+            "Dist from 200 DMA": "31.09%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "SHALPAINTS",
+            "Price (\u20b9)": 133.38,
+            "50 DMA": 91.72,
+            "100 DMA": 85.28,
+            "200 DMA": 68.14,
+            "Dist from 200 DMA": "95.75%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "PATANJALI",
+            "Price (\u20b9)": 393.3,
+            "50 DMA": 382.96,
+            "100 DMA": 367.56,
+            "200 DMA": 409.76,
+            "Dist from 200 DMA": "-4.02%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "INFY",
+            "Price (\u20b9)": 1228.0,
+            "50 DMA": 1112.85,
+            "100 DMA": 1097.74,
+            "200 DMA": 1125.84,
+            "Dist from 200 DMA": "9.07%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "KARURVYSYA",
+            "Price (\u20b9)": 336.15,
+            "50 DMA": 352.6,
+            "100 DMA": 344.36,
+            "200 DMA": 318.26,
+            "Dist from 200 DMA": "5.62%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "AFIL",
+            "Price (\u20b9)": 8.5,
+            "50 DMA": 7.78,
+            "100 DMA": 8.49,
+            "200 DMA": 8.73,
+            "Dist from 200 DMA": "-2.67%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "KALYANKJIL",
+            "Price (\u20b9)": 710.6,
+            "50 DMA": 601.13,
+            "100 DMA": 597.8,
+            "200 DMA": 495.56,
+            "Dist from 200 DMA": "43.39%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "IDFCFIRSTB",
+            "Price (\u20b9)": 83.49,
+            "50 DMA": 80.22,
+            "100 DMA": 82.53,
+            "200 DMA": 76.74,
+            "Dist from 200 DMA": "8.8%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "CROMPTON",
+            "Price (\u20b9)": 193.12,
+            "50 DMA": 207.12,
+            "100 DMA": 224.7,
+            "200 DMA": 242.52,
+            "Dist from 200 DMA": "-20.37%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "ITC",
+            "Price (\u20b9)": 301.1,
+            "50 DMA": 279.66,
+            "100 DMA": 276.36,
+            "200 DMA": 285.2,
+            "Dist from 200 DMA": "5.57%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "MSUMI",
+            "Price (\u20b9)": 40.24,
+            "50 DMA": 37.59,
+            "100 DMA": 38.04,
+            "200 DMA": 38.6,
+            "Dist from 200 DMA": "4.25%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "HFCL",
+            "Price (\u20b9)": 185.8,
+            "50 DMA": 217.99,
+            "100 DMA": 218.75,
+            "200 DMA": 175.56,
+            "Dist from 200 DMA": "5.84%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "FEDERALBNK",
+            "Price (\u20b9)": 352.0,
+            "50 DMA": 345.26,
+            "100 DMA": 347.03,
+            "200 DMA": 320.77,
+            "Dist from 200 DMA": "9.74%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "GAIL",
+            "Price (\u20b9)": 201.38,
+            "50 DMA": 179.64,
+            "100 DMA": 176.58,
+            "200 DMA": 169.08,
+            "Dist from 200 DMA": "19.1%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "SEPC",
+            "Price (\u20b9)": 3.82,
+            "50 DMA": 4.93,
+            "100 DMA": 5.31,
+            "200 DMA": 6.13,
+            "Dist from 200 DMA": "-37.72%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
@@ -317,327 +434,696 @@
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "HFCL",
-            "Price (\u20b9)": 176.51,
-            "50 DMA": 217.4,
-            "100 DMA": 218.38,
-            "200 DMA": 176.08,
-            "Dist from 200 DMA": "0.25%",
+            "Symbol": "RELIANCE",
+            "Price (\u20b9)": 1278.8,
+            "50 DMA": 1271.33,
+            "100 DMA": 1280.78,
+            "200 DMA": 1314.96,
+            "Dist from 200 DMA": "-2.75%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "ALOKINDS",
-            "Price (\u20b9)": 7.91,
-            "50 DMA": 8.1,
-            "100 DMA": 9.05,
-            "200 DMA": 11.11,
-            "Dist from 200 DMA": "-28.83%",
+            "Symbol": "CARBORUNIV",
+            "Price (\u20b9)": 1035.2,
+            "50 DMA": 1090.17,
+            "100 DMA": 1100.82,
+            "200 DMA": 1031.65,
+            "Dist from 200 DMA": "0.34%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "GROWW",
-            "Price (\u20b9)": 236.03,
-            "50 DMA": 209.06,
-            "100 DMA": 201.77,
-            "200 DMA": 194.65,
-            "Dist from 200 DMA": "21.26%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "POWERGRID",
-            "Price (\u20b9)": 267.3,
-            "50 DMA": 257.69,
-            "100 DMA": 263.08,
-            "200 DMA": 277.92,
-            "Dist from 200 DMA": "-3.82%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "SYNCOMF",
-            "Price (\u20b9)": 27.44,
-            "50 DMA": 23.1,
-            "100 DMA": 19.92,
-            "200 DMA": 16.67,
-            "Dist from 200 DMA": "64.6%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "GAIL",
-            "Price (\u20b9)": 198.77,
-            "50 DMA": 180.17,
-            "100 DMA": 176.86,
-            "200 DMA": 169.25,
-            "Dist from 200 DMA": "17.44%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "NMDC",
-            "Price (\u20b9)": 66.62,
-            "50 DMA": 69.57,
-            "100 DMA": 76.19,
-            "200 DMA": 80.22,
-            "Dist from 200 DMA": "-16.95%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "BEL",
-            "Price (\u20b9)": 420.7,
-            "50 DMA": 391.72,
-            "100 DMA": 396.84,
-            "200 DMA": 411.89,
-            "Dist from 200 DMA": "2.14%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "KELLTONTEC",
-            "Price (\u20b9)": 14.03,
-            "50 DMA": 11.95,
-            "100 DMA": 12.93,
-            "200 DMA": 14.46,
-            "Dist from 200 DMA": "-3.0%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "IBULLSLTD",
-            "Price (\u20b9)": 28.07,
-            "50 DMA": 30.9,
-            "100 DMA": 29.32,
-            "200 DMA": 23.85,
-            "Dist from 200 DMA": "17.7%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "SHALPAINTS",
-            "Price (\u20b9)": 138.85,
-            "50 DMA": 91.82,
-            "100 DMA": 85.34,
-            "200 DMA": 68.17,
-            "Dist from 200 DMA": "103.69%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "INOXWIND",
-            "Price (\u20b9)": 50.29,
-            "50 DMA": 60.44,
-            "100 DMA": 67.86,
-            "200 DMA": 78.79,
-            "Dist from 200 DMA": "-36.17%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "MMTC",
-            "Price (\u20b9)": 52.09,
-            "50 DMA": 53.33,
-            "100 DMA": 57.87,
-            "200 DMA": 60.67,
-            "Dist from 200 DMA": "-14.15%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "HCC",
-            "Price (\u20b9)": 15.12,
-            "50 DMA": 17.76,
-            "100 DMA": 19.81,
-            "200 DMA": 20.24,
-            "Dist from 200 DMA": "-25.3%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "RPOWER",
-            "Price (\u20b9)": 16.49,
-            "50 DMA": 18.22,
-            "100 DMA": 20.41,
-            "200 DMA": 23.09,
-            "Dist from 200 DMA": "-28.6%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "MUFIN",
-            "Price (\u20b9)": 133.75,
-            "50 DMA": 134.66,
-            "100 DMA": 134.1,
-            "200 DMA": 125.34,
-            "Dist from 200 DMA": "6.71%",
+            "Symbol": "IRB",
+            "Price (\u20b9)": 16.48,
+            "50 DMA": 17.18,
+            "100 DMA": 18.21,
+            "200 DMA": 19.56,
+            "Dist from 200 DMA": "-15.76%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
             "Symbol": "KOTAKBANK",
-            "Price (\u20b9)": 517.7,
-            "50 DMA": 472.01,
-            "100 DMA": 437.46,
-            "200 DMA": 411.32,
-            "Dist from 200 DMA": "25.86%",
+            "Price (\u20b9)": 510.0,
+            "50 DMA": 469.69,
+            "100 DMA": 436.18,
+            "200 DMA": 410.85,
+            "Dist from 200 DMA": "24.13%",
             "CAR Signal": "Short History"
         },
         {
-            "Symbol": "UNIONBANK",
-            "Price (\u20b9)": 210.55,
-            "50 DMA": 192.25,
-            "100 DMA": 186.2,
-            "200 DMA": 178.14,
-            "Dist from 200 DMA": "18.19%",
+            "Symbol": "MOBIKWIK",
+            "Price (\u20b9)": 213.81,
+            "50 DMA": 220.28,
+            "100 DMA": 210.67,
+            "200 DMA": 203.74,
+            "Dist from 200 DMA": "4.94%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "CUPID",
-            "Price (\u20b9)": 467.3,
-            "50 DMA": 364.1,
-            "100 DMA": 313.62,
-            "200 DMA": 220.17,
-            "Dist from 200 DMA": "112.24%",
+            "Symbol": "TFCILTD",
+            "Price (\u20b9)": 172.57,
+            "50 DMA": 160.81,
+            "100 DMA": 141.74,
+            "200 DMA": 107.19,
+            "Dist from 200 DMA": "60.99%",
             "CAR Signal": "Short History"
         },
         {
-            "Symbol": "KWIL",
-            "Price (\u20b9)": 41.98,
-            "50 DMA": 38.96,
-            "100 DMA": 38.91,
-            "200 DMA": 33.86,
-            "Dist from 200 DMA": "23.97%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "ASHOKLEY",
-            "Price (\u20b9)": 152.31,
-            "50 DMA": 152.95,
-            "100 DMA": 159.41,
-            "200 DMA": 161.77,
-            "Dist from 200 DMA": "-5.85%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "JSWENERGY",
-            "Price (\u20b9)": 493.8,
-            "50 DMA": 492.48,
-            "100 DMA": 516.83,
-            "200 DMA": 525.46,
-            "Dist from 200 DMA": "-6.02%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "EQUITASBNK",
-            "Price (\u20b9)": 49.87,
-            "50 DMA": 59.35,
-            "100 DMA": 66.9,
-            "200 DMA": 67.36,
-            "Dist from 200 DMA": "-25.97%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "BANKBARODA",
-            "Price (\u20b9)": 293.5,
-            "50 DMA": 256.51,
-            "100 DMA": 249.07,
-            "200 DMA": 258.28,
-            "Dist from 200 DMA": "13.64%",
+            "Symbol": "IOC",
+            "Price (\u20b9)": 145.87,
+            "50 DMA": 137.86,
+            "100 DMA": 138.0,
+            "200 DMA": 141.63,
+            "Dist from 200 DMA": "2.99%",
             "CAR Signal": "BUY (CAR Rising)"
         },
         {
-            "Symbol": "TMPV",
-            "Price (\u20b9)": 266.15,
-            "50 DMA": 272.96,
-            "100 DMA": 296.67,
-            "200 DMA": 323.11,
-            "Dist from 200 DMA": "-17.63%",
+            "Symbol": "NTPC",
+            "Price (\u20b9)": 313.55,
+            "50 DMA": 316.0,
+            "100 DMA": 323.9,
+            "200 DMA": 346.07,
+            "Dist from 200 DMA": "-9.4%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "EASEMYTRIP",
-            "Price (\u20b9)": 5.85,
-            "50 DMA": 5.9,
-            "100 DMA": 6.08,
-            "200 DMA": 6.84,
-            "Dist from 200 DMA": "-14.41%",
-            "CAR Signal": "AVOID (CAR Falling)"
+            "Symbol": "BANKINDIA",
+            "Price (\u20b9)": 178.45,
+            "50 DMA": 146.12,
+            "100 DMA": 143.87,
+            "200 DMA": 144.25,
+            "Dist from 200 DMA": "23.71%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "SAGILITY",
+            "Price (\u20b9)": 44.63,
+            "50 DMA": 44.37,
+            "100 DMA": 44.15,
+            "200 DMA": 42.5,
+            "Dist from 200 DMA": "5.0%",
+            "CAR Signal": "BUY (CAR Rising)"
         },
         {
             "Symbol": "SBC",
-            "Price (\u20b9)": 75.47,
-            "50 DMA": 66.35,
-            "100 DMA": 54.83,
-            "200 DMA": 45.12,
-            "Dist from 200 DMA": "67.27%",
+            "Price (\u20b9)": 74.56,
+            "50 DMA": 66.33,
+            "100 DMA": 54.82,
+            "200 DMA": 45.11,
+            "Dist from 200 DMA": "65.27%",
             "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "IDFCFIRSTB",
-            "Price (\u20b9)": 83.8,
-            "50 DMA": 80.29,
-            "100 DMA": 82.57,
-            "200 DMA": 76.74,
-            "Dist from 200 DMA": "9.2%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "ITCHOTELS",
-            "Price (\u20b9)": 202.3,
-            "50 DMA": 174.37,
-            "100 DMA": 168.34,
-            "200 DMA": 165.13,
-            "Dist from 200 DMA": "22.51%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "SBIN",
-            "Price (\u20b9)": 1133.8,
-            "50 DMA": 1036.58,
-            "100 DMA": 1032.9,
-            "200 DMA": 1036.65,
-            "Dist from 200 DMA": "9.37%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "WIPRO",
-            "Price (\u20b9)": 197.65,
-            "50 DMA": 185.8,
-            "100 DMA": 181.2,
-            "200 DMA": 185.97,
-            "Dist from 200 DMA": "6.28%",
-            "CAR Signal": "BUY (CAR Rising)"
         },
         {
             "Symbol": "VMM",
-            "Price (\u20b9)": 83.07,
-            "50 DMA": 93.19,
-            "100 DMA": 100.0,
-            "200 DMA": 108.45,
-            "Dist from 200 DMA": "-23.4%",
+            "Price (\u20b9)": 84.2,
+            "50 DMA": 93.55,
+            "100 DMA": 100.27,
+            "200 DMA": 108.63,
+            "Dist from 200 DMA": "-22.49%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
             "Symbol": "ONGC",
-            "Price (\u20b9)": 220.99,
-            "50 DMA": 220.87,
-            "100 DMA": 225.12,
-            "200 DMA": 242.61,
-            "Dist from 200 DMA": "-8.91%",
+            "Price (\u20b9)": 221.4,
+            "50 DMA": 220.9,
+            "100 DMA": 225.29,
+            "200 DMA": 242.78,
+            "Dist from 200 DMA": "-8.81%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "GENUSPOWER",
-            "Price (\u20b9)": 252.0,
-            "50 DMA": 274.4,
-            "100 DMA": 296.2,
-            "200 DMA": 293.57,
-            "Dist from 200 DMA": "-14.16%",
+            "Symbol": "MEESHO",
+            "Price (\u20b9)": 264.75,
+            "50 DMA": 240.48,
+            "100 DMA": 221.12,
+            "200 DMA": 196.24,
+            "Dist from 200 DMA": "34.91%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "HCC",
+            "Price (\u20b9)": 15.2,
+            "50 DMA": 17.87,
+            "100 DMA": 19.89,
+            "200 DMA": 20.26,
+            "Dist from 200 DMA": "-24.98%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "ICICIBANK",
-            "Price (\u20b9)": 1671.5,
-            "50 DMA": 1494.09,
-            "100 DMA": 1450.89,
-            "200 DMA": 1377.19,
-            "Dist from 200 DMA": "21.37%",
+            "Symbol": "NHPC",
+            "Price (\u20b9)": 78.0,
+            "50 DMA": 75.56,
+            "100 DMA": 76.35,
+            "200 DMA": 76.9,
+            "Dist from 200 DMA": "1.43%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "KEC",
+            "Price (\u20b9)": 318.25,
+            "50 DMA": 330.9,
+            "100 DMA": 383.03,
+            "200 DMA": 457.75,
+            "Dist from 200 DMA": "-30.48%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "EQUITASBNK",
+            "Price (\u20b9)": 47.82,
+            "50 DMA": 59.68,
+            "100 DMA": 67.17,
+            "200 DMA": 67.46,
+            "Dist from 200 DMA": "-29.11%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "RPOWER",
+            "Price (\u20b9)": 16.61,
+            "50 DMA": 18.29,
+            "100 DMA": 20.49,
+            "200 DMA": 23.15,
+            "Dist from 200 DMA": "-28.25%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "CUB",
+            "Price (\u20b9)": 210.1,
+            "50 DMA": 225.54,
+            "100 DMA": 223.89,
+            "200 DMA": 209.85,
+            "Dist from 200 DMA": "0.12%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "UNIONBANK",
+            "Price (\u20b9)": 213.92,
+            "50 DMA": 191.47,
+            "100 DMA": 185.78,
+            "200 DMA": 178.01,
+            "Dist from 200 DMA": "20.17%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "MOTHERSON",
+            "Price (\u20b9)": 165.0,
+            "50 DMA": 161.53,
+            "100 DMA": 160.88,
+            "200 DMA": 145.67,
+            "Dist from 200 DMA": "13.27%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "RENUKA",
+            "Price (\u20b9)": 19.73,
+            "50 DMA": 19.67,
+            "100 DMA": 21.44,
+            "200 DMA": 23.07,
+            "Dist from 200 DMA": "-14.49%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "BPCL",
+            "Price (\u20b9)": 295.8,
+            "50 DMA": 298.82,
+            "100 DMA": 306.74,
+            "200 DMA": 308.67,
+            "Dist from 200 DMA": "-4.17%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "BANKBARODA",
+            "Price (\u20b9)": 294.8,
+            "50 DMA": 255.19,
+            "100 DMA": 248.6,
+            "200 DMA": 258.28,
+            "Dist from 200 DMA": "14.14%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "RTNPOWER",
+            "Price (\u20b9)": 6.42,
+            "50 DMA": 6.52,
+            "100 DMA": 7.23,
+            "200 DMA": 8.13,
+            "Dist from 200 DMA": "-21.03%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "BHEL",
+            "Price (\u20b9)": 429.3,
+            "50 DMA": 424.43,
+            "100 DMA": 422.0,
+            "200 DMA": 380.94,
+            "Dist from 200 DMA": "12.69%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "JSWENERGY",
+            "Price (\u20b9)": 478.3,
+            "50 DMA": 492.5,
+            "100 DMA": 517.31,
+            "200 DMA": 525.42,
+            "Dist from 200 DMA": "-8.97%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "BANDHANBNK",
+            "Price (\u20b9)": 156.71,
+            "50 DMA": 165.12,
+            "100 DMA": 169.77,
+            "200 DMA": 177.97,
+            "Dist from 200 DMA": "-11.94%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "COALINDIA",
+            "Price (\u20b9)": 385.9,
+            "50 DMA": 396.2,
+            "100 DMA": 398.47,
+            "200 DMA": 412.59,
+            "Dist from 200 DMA": "-6.47%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "AXISBANK",
+            "Price (\u20b9)": 1424.0,
+            "50 DMA": 1305.67,
+            "100 DMA": 1275.36,
+            "200 DMA": 1289.28,
+            "Dist from 200 DMA": "10.45%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "GATECH",
+            "Price (\u20b9)": 0.51,
+            "50 DMA": 0.55,
+            "100 DMA": 0.65,
+            "200 DMA": 0.57,
+            "Dist from 200 DMA": "-10.57%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "VEDL",
+            "Price (\u20b9)": 237.27,
+            "50 DMA": 246.33,
+            "100 DMA": 255.14,
+            "200 DMA": 368.8,
+            "Dist from 200 DMA": "-35.66%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "NBCC",
+            "Price (\u20b9)": 74.0,
+            "50 DMA": 75.56,
+            "100 DMA": 82.11,
+            "200 DMA": 88.1,
+            "Dist from 200 DMA": "-16.01%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "URBANCO",
+            "Price (\u20b9)": 187.01,
+            "50 DMA": 164.27,
+            "100 DMA": 158.89,
+            "200 DMA": 142.29,
+            "Dist from 200 DMA": "31.42%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "BEL",
+            "Price (\u20b9)": 419.3,
+            "50 DMA": 391.01,
+            "100 DMA": 396.72,
+            "200 DMA": 412.01,
+            "Dist from 200 DMA": "1.77%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "PIIND",
+            "Price (\u20b9)": 1591.0,
+            "50 DMA": 1917.86,
+            "100 DMA": 2223.54,
+            "200 DMA": 2552.44,
+            "Dist from 200 DMA": "-37.67%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
             "Symbol": "IRFC",
-            "Price (\u20b9)": 79.07,
-            "50 DMA": 78.88,
-            "100 DMA": 81.28,
-            "200 DMA": 88.87,
-            "Dist from 200 DMA": "-11.03%",
+            "Price (\u20b9)": 79.55,
+            "50 DMA": 78.84,
+            "100 DMA": 81.36,
+            "200 DMA": 89.03,
+            "Dist from 200 DMA": "-10.65%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "STLNETWORK",
+            "Price (\u20b9)": 47.18,
+            "50 DMA": 42.41,
+            "100 DMA": 36.16,
+            "200 DMA": 30.32,
+            "Dist from 200 DMA": "55.6%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "UCOBANK",
+            "Price (\u20b9)": 24.55,
+            "50 DMA": 23.69,
+            "100 DMA": 24.53,
+            "200 DMA": 25.28,
+            "Dist from 200 DMA": "-2.9%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "EDELWEISS",
+            "Price (\u20b9)": 114.63,
+            "50 DMA": 127.31,
+            "100 DMA": 125.94,
+            "200 DMA": 120.01,
+            "Dist from 200 DMA": "-4.48%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "HINDPETRO",
+            "Price (\u20b9)": 384.8,
+            "50 DMA": 363.87,
+            "100 DMA": 364.9,
+            "200 DMA": 365.3,
+            "Dist from 200 DMA": "5.34%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "DBREALTY",
+            "Price (\u20b9)": 77.83,
+            "50 DMA": 84.28,
+            "100 DMA": 95.59,
+            "200 DMA": 103.28,
+            "Dist from 200 DMA": "-24.65%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "LLOYDSENGG",
+            "Price (\u20b9)": 80.84,
+            "50 DMA": 87.75,
+            "100 DMA": 87.95,
+            "200 DMA": 75.27,
+            "Dist from 200 DMA": "7.4%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "ICICIBANK",
+            "Price (\u20b9)": 1660.0,
+            "50 DMA": 1486.7,
+            "100 DMA": 1448.5,
+            "200 DMA": 1375.82,
+            "Dist from 200 DMA": "20.66%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "JIOFIN",
+            "Price (\u20b9)": 212.65,
+            "50 DMA": 218.21,
+            "100 DMA": 229.66,
+            "200 DMA": 234.89,
+            "Dist from 200 DMA": "-9.47%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "DEVYANI",
+            "Price (\u20b9)": 124.92,
+            "50 DMA": 124.53,
+            "100 DMA": 128.81,
+            "200 DMA": 121.26,
+            "Dist from 200 DMA": "3.02%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "FAZE3Q",
+            "Price (\u20b9)": 585.6,
+            "50 DMA": 494.67,
+            "100 DMA": 499.81,
+            "200 DMA": 499.16,
+            "Dist from 200 DMA": "17.32%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "ANGELONE",
+            "Price (\u20b9)": 386.5,
+            "50 DMA": 324.97,
+            "100 DMA": 310.43,
+            "200 DMA": 302.38,
+            "Dist from 200 DMA": "27.82%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "SAKSOFT",
+            "Price (\u20b9)": 165.87,
+            "50 DMA": 133.97,
+            "100 DMA": 146.58,
+            "200 DMA": 145.02,
+            "Dist from 200 DMA": "14.38%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "SOUTHBANK",
+            "Price (\u20b9)": 56.72,
+            "50 DMA": 54.8,
+            "100 DMA": 50.49,
+            "200 DMA": 45.66,
+            "Dist from 200 DMA": "24.22%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "RBLBANK",
+            "Price (\u20b9)": 412.45,
+            "50 DMA": 386.76,
+            "100 DMA": 388.19,
+            "200 DMA": 360.65,
+            "Dist from 200 DMA": "14.36%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "SAMMAANCAP",
+            "Price (\u20b9)": 126.6,
+            "50 DMA": 126.97,
+            "100 DMA": 140.43,
+            "200 DMA": 148.35,
+            "Dist from 200 DMA": "-14.66%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "CAMLINFINE",
+            "Price (\u20b9)": 70.9,
+            "50 DMA": 81.15,
+            "100 DMA": 96.28,
+            "200 DMA": 111.37,
+            "Dist from 200 DMA": "-36.34%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "IOB",
+            "Price (\u20b9)": 31.87,
+            "50 DMA": 30.63,
+            "100 DMA": 31.98,
+            "200 DMA": 33.05,
+            "Dist from 200 DMA": "-3.56%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "RMDRIP",
+            "Price (\u20b9)": 20.36,
+            "50 DMA": 19.16,
+            "100 DMA": 19.58,
+            "200 DMA": 22.25,
+            "Dist from 200 DMA": "-8.5%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "CUPID",
+            "Price (\u20b9)": 470.1,
+            "50 DMA": 360.04,
+            "100 DMA": 311.09,
+            "200 DMA": 218.27,
+            "Dist from 200 DMA": "115.38%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "KELLTONTEC",
+            "Price (\u20b9)": 13.89,
+            "50 DMA": 11.93,
+            "100 DMA": 12.94,
+            "200 DMA": 14.49,
+            "Dist from 200 DMA": "-4.16%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "POWERGRID",
+            "Price (\u20b9)": 263.9,
+            "50 DMA": 257.52,
+            "100 DMA": 263.19,
+            "200 DMA": 278.06,
+            "Dist from 200 DMA": "-5.09%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "JYOTISTRUC",
+            "Price (\u20b9)": 10.87,
+            "50 DMA": 10.41,
+            "100 DMA": 10.42,
+            "200 DMA": 11.21,
+            "Dist from 200 DMA": "-3.01%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "SBIN",
+            "Price (\u20b9)": 1130.5,
+            "50 DMA": 1033.14,
+            "100 DMA": 1032.0,
+            "200 DMA": 1036.94,
+            "Dist from 200 DMA": "9.02%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "SHRIRAMFIN",
+            "Price (\u20b9)": 900.0,
+            "50 DMA": 928.54,
+            "100 DMA": 992.23,
+            "200 DMA": 984.59,
+            "Dist from 200 DMA": "-8.59%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "UNITECH",
+            "Price (\u20b9)": 4.2,
+            "50 DMA": 4.0,
+            "100 DMA": 4.07,
+            "200 DMA": 4.39,
+            "Dist from 200 DMA": "-4.42%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "SHADOWFAX",
+            "Price (\u20b9)": 309.6,
+            "50 DMA": 293.68,
+            "100 DMA": 270.4,
+            "200 DMA": 218.57,
+            "Dist from 200 DMA": "41.65%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "CGCL",
+            "Price (\u20b9)": 239.97,
+            "50 DMA": 237.48,
+            "100 DMA": 242.18,
+            "200 DMA": 217.39,
+            "Dist from 200 DMA": "10.39%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "BAJFINANCE",
+            "Price (\u20b9)": 1073.4,
+            "50 DMA": 1021.16,
+            "100 DMA": 1043.54,
+            "200 DMA": 986.76,
+            "Dist from 200 DMA": "8.78%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "ONEPOINT",
+            "Price (\u20b9)": 86.79,
+            "50 DMA": 76.12,
+            "100 DMA": 66.8,
+            "200 DMA": 60.24,
+            "Dist from 200 DMA": "44.07%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "WIPRO",
+            "Price (\u20b9)": 200.03,
+            "50 DMA": 185.08,
+            "100 DMA": 180.97,
+            "200 DMA": 186.05,
+            "Dist from 200 DMA": "7.52%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "SUVEN",
+            "Price (\u20b9)": 283.85,
+            "50 DMA": 283.18,
+            "100 DMA": 312.52,
+            "200 DMA": 265.56,
+            "Dist from 200 DMA": "6.89%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "DHANBANK",
+            "Price (\u20b9)": 42.01,
+            "50 DMA": 35.64,
+            "100 DMA": 33.87,
+            "200 DMA": 31.42,
+            "Dist from 200 DMA": "33.71%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "NMDC",
+            "Price (\u20b9)": 66.71,
+            "50 DMA": 69.77,
+            "100 DMA": 76.35,
+            "200 DMA": 80.27,
+            "Dist from 200 DMA": "-16.9%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "ZEEL",
+            "Price (\u20b9)": 67.67,
+            "50 DMA": 69.65,
+            "100 DMA": 81.69,
+            "200 DMA": 85.45,
+            "Dist from 200 DMA": "-20.8%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "PAISALO",
+            "Price (\u20b9)": 74.15,
+            "50 DMA": 77.29,
+            "100 DMA": 75.83,
+            "200 DMA": 61.92,
+            "Dist from 200 DMA": "19.76%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "IFCI",
+            "Price (\u20b9)": 55.25,
+            "50 DMA": 61.52,
+            "100 DMA": 70.62,
+            "200 DMA": 67.76,
+            "Dist from 200 DMA": "-18.46%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "JSWINFRA",
+            "Price (\u20b9)": 329.1,
+            "50 DMA": 340.57,
+            "100 DMA": 338.59,
+            "200 DMA": 308.18,
+            "Dist from 200 DMA": "6.79%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "ORICONENT",
+            "Price (\u20b9)": 52.93,
+            "50 DMA": 54.25,
+            "100 DMA": 54.13,
+            "200 DMA": 58.34,
+            "Dist from 200 DMA": "-9.28%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "MUFIN",
+            "Price (\u20b9)": 134.15,
+            "50 DMA": 134.66,
+            "100 DMA": 134.1,
+            "200 DMA": 125.35,
+            "Dist from 200 DMA": "7.02%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
@@ -650,1425 +1136,921 @@
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "MEESHO",
-            "Price (\u20b9)": 266.2,
-            "50 DMA": 240.51,
-            "100 DMA": 221.14,
-            "200 DMA": 196.25,
-            "Dist from 200 DMA": "35.64%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "BUILDPRO",
-            "Price (\u20b9)": 165.66,
-            "50 DMA": 199.72,
-            "100 DMA": 226.5,
-            "200 DMA": 219.32,
-            "Dist from 200 DMA": "-24.47%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "SAMMAANCAP",
-            "Price (\u20b9)": 125.39,
-            "50 DMA": 126.7,
-            "100 DMA": 140.05,
-            "200 DMA": 148.24,
-            "Dist from 200 DMA": "-15.42%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "JYOTISTRUC",
-            "Price (\u20b9)": 10.85,
-            "50 DMA": 10.45,
-            "100 DMA": 10.42,
-            "200 DMA": 11.21,
-            "Dist from 200 DMA": "-3.17%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "GATECH",
-            "Price (\u20b9)": 0.51,
-            "50 DMA": 0.55,
-            "100 DMA": 0.65,
-            "200 DMA": 0.57,
-            "Dist from 200 DMA": "-10.57%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "RBLBANK",
-            "Price (\u20b9)": 413.35,
-            "50 DMA": 386.78,
-            "100 DMA": 388.2,
-            "200 DMA": 360.65,
-            "Dist from 200 DMA": "14.61%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "FCL",
-            "Price (\u20b9)": 45.57,
-            "50 DMA": 50.65,
-            "100 DMA": 49.13,
-            "200 DMA": 39.55,
-            "Dist from 200 DMA": "15.22%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "BANKINDIA",
-            "Price (\u20b9)": 177.55,
-            "50 DMA": 147.07,
-            "100 DMA": 144.22,
-            "200 DMA": 144.31,
-            "Dist from 200 DMA": "23.03%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "PSB",
-            "Price (\u20b9)": 21.92,
-            "50 DMA": 20.86,
-            "100 DMA": 22.01,
-            "200 DMA": 23.01,
-            "Dist from 200 DMA": "-4.74%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "NIITMTS",
-            "Price (\u20b9)": 199.62,
-            "50 DMA": 183.33,
-            "100 DMA": 206.86,
-            "200 DMA": 239.5,
-            "Dist from 200 DMA": "-16.65%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "IVALUE",
-            "Price (\u20b9)": 284.87,
-            "50 DMA": 227.07,
-            "100 DMA": 243.56,
-            "200 DMA": 246.38,
-            "Dist from 200 DMA": "15.62%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "BANDHANBNK",
-            "Price (\u20b9)": 156.61,
-            "50 DMA": 164.64,
-            "100 DMA": 169.22,
-            "200 DMA": 177.91,
-            "Dist from 200 DMA": "-11.97%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "STLNETWORK",
-            "Price (\u20b9)": 45.93,
-            "50 DMA": 42.29,
-            "100 DMA": 36.37,
-            "200 DMA": 30.45,
-            "Dist from 200 DMA": "50.86%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "CGCL",
-            "Price (\u20b9)": 238.67,
-            "50 DMA": 237.28,
-            "100 DMA": 242.0,
-            "200 DMA": 217.72,
-            "Dist from 200 DMA": "9.62%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "COALINDIA",
-            "Price (\u20b9)": 390.1,
-            "50 DMA": 395.76,
-            "100 DMA": 398.3,
-            "200 DMA": 412.56,
-            "Dist from 200 DMA": "-5.44%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "IOC",
-            "Price (\u20b9)": 147.48,
-            "50 DMA": 138.15,
-            "100 DMA": 138.07,
-            "200 DMA": 141.51,
-            "Dist from 200 DMA": "4.22%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "DHANBANK",
-            "Price (\u20b9)": 41.5,
-            "50 DMA": 35.91,
-            "100 DMA": 33.94,
-            "200 DMA": 31.51,
-            "Dist from 200 DMA": "31.72%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "KALYANKJIL",
-            "Price (\u20b9)": 678.3,
-            "50 DMA": 603.41,
-            "100 DMA": 598.87,
-            "200 DMA": 496.86,
-            "Dist from 200 DMA": "36.52%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "INFY",
-            "Price (\u20b9)": 1208.8,
-            "50 DMA": 1117.41,
-            "100 DMA": 1099.11,
-            "200 DMA": 1125.23,
-            "Dist from 200 DMA": "7.43%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "BHARTIARTL",
-            "Price (\u20b9)": 2016.9,
-            "50 DMA": 1982.7,
-            "100 DMA": 1938.82,
-            "200 DMA": 1887.8,
-            "Dist from 200 DMA": "6.84%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "RVNL",
-            "Price (\u20b9)": 187.05,
-            "50 DMA": 191.45,
-            "100 DMA": 204.72,
-            "200 DMA": 235.8,
-            "Dist from 200 DMA": "-20.67%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "RSYSTEMS",
-            "Price (\u20b9)": 273.32,
-            "50 DMA": 254.57,
-            "100 DMA": 247.6,
-            "200 DMA": 252.9,
-            "Dist from 200 DMA": "8.07%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "BIOCON",
-            "Price (\u20b9)": 406.45,
-            "50 DMA": 360.84,
-            "100 DMA": 385.94,
-            "200 DMA": 390.07,
-            "Dist from 200 DMA": "4.2%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "SOUTHBANK",
-            "Price (\u20b9)": 56.3,
-            "50 DMA": 54.79,
-            "100 DMA": 50.48,
-            "200 DMA": 45.66,
-            "Dist from 200 DMA": "23.31%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "JSWINFRA",
-            "Price (\u20b9)": 327.1,
-            "50 DMA": 340.14,
-            "100 DMA": 338.44,
-            "200 DMA": 308.52,
-            "Dist from 200 DMA": "6.02%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "ITC",
-            "Price (\u20b9)": 303.15,
-            "50 DMA": 280.41,
-            "100 DMA": 276.58,
-            "200 DMA": 285.14,
-            "Dist from 200 DMA": "6.32%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "NTPC",
-            "Price (\u20b9)": 321.6,
-            "50 DMA": 316.07,
-            "100 DMA": 323.76,
-            "200 DMA": 345.88,
-            "Dist from 200 DMA": "-7.02%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "RTNPOWER",
-            "Price (\u20b9)": 6.44,
-            "50 DMA": 6.51,
-            "100 DMA": 7.21,
-            "200 DMA": 8.12,
-            "Dist from 200 DMA": "-20.67%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "RENUKA",
-            "Price (\u20b9)": 19.76,
-            "50 DMA": 19.6,
-            "100 DMA": 21.41,
-            "200 DMA": 23.05,
-            "Dist from 200 DMA": "-14.27%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "CHEMPLASTS",
-            "Price (\u20b9)": 335.65,
-            "50 DMA": 231.32,
-            "100 DMA": 208.09,
-            "200 DMA": 220.15,
-            "Dist from 200 DMA": "52.46%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "VSSL",
-            "Price (\u20b9)": 384.35,
-            "50 DMA": 371.45,
-            "100 DMA": 360.73,
-            "200 DMA": 310.6,
-            "Dist from 200 DMA": "23.75%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "JIOFIN",
-            "Price (\u20b9)": 213.51,
-            "50 DMA": 218.07,
-            "100 DMA": 229.37,
-            "200 DMA": 234.65,
-            "Dist from 200 DMA": "-9.01%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "IFCI",
-            "Price (\u20b9)": 54.59,
-            "50 DMA": 61.2,
-            "100 DMA": 70.45,
-            "200 DMA": 67.72,
-            "Dist from 200 DMA": "-19.38%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "VIKRAMSOLR",
-            "Price (\u20b9)": 154.5,
-            "50 DMA": 141.58,
-            "100 DMA": 156.23,
-            "200 DMA": 177.73,
-            "Dist from 200 DMA": "-13.07%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "DELTACORP",
-            "Price (\u20b9)": 79.4,
-            "50 DMA": 78.29,
-            "100 DMA": 69.57,
-            "200 DMA": 66.73,
-            "Dist from 200 DMA": "18.99%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "ADANIPORTS",
-            "Price (\u20b9)": 1879.5,
-            "50 DMA": 1842.72,
-            "100 DMA": 1783.71,
-            "200 DMA": 1713.02,
-            "Dist from 200 DMA": "9.72%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "UNITECH",
-            "Price (\u20b9)": 4.24,
-            "50 DMA": 4.01,
-            "100 DMA": 4.06,
-            "200 DMA": 4.39,
-            "Dist from 200 DMA": "-3.4%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "PWL",
-            "Price (\u20b9)": 146.0,
-            "50 DMA": 132.96,
-            "100 DMA": 129.72,
-            "200 DMA": 118.17,
-            "Dist from 200 DMA": "23.55%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "EDELWEISS",
-            "Price (\u20b9)": 120.4,
-            "50 DMA": 127.0,
-            "100 DMA": 125.96,
-            "200 DMA": 120.01,
-            "Dist from 200 DMA": "0.33%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "VEDL",
-            "Price (\u20b9)": 233.4,
-            "50 DMA": 245.92,
-            "100 DMA": 254.99,
-            "200 DMA": 366.75,
-            "Dist from 200 DMA": "-36.36%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "TEMBO",
-            "Price (\u20b9)": 55.96,
-            "50 DMA": 53.5,
-            "100 DMA": 55.61,
-            "200 DMA": 55.77,
-            "Dist from 200 DMA": "0.35%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "IDBI",
-            "Price (\u20b9)": 75.45,
-            "50 DMA": 79.95,
-            "100 DMA": 82.53,
-            "200 DMA": 82.06,
-            "Dist from 200 DMA": "-8.05%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "SUBEXLTD",
-            "Price (\u20b9)": 19.81,
-            "50 DMA": 18.36,
-            "100 DMA": 17.39,
-            "200 DMA": 13.74,
-            "Dist from 200 DMA": "44.2%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
             "Symbol": "TECHM",
-            "Price (\u20b9)": 950.65,
-            "50 DMA": 866.36,
-            "100 DMA": 828.37,
-            "200 DMA": 760.72,
-            "Dist from 200 DMA": "24.97%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "TFCILTD",
-            "Price (\u20b9)": 164.93,
-            "50 DMA": 160.66,
-            "100 DMA": 141.67,
-            "200 DMA": 107.16,
-            "Dist from 200 DMA": "53.92%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "TMCV",
-            "Price (\u20b9)": 425.3,
-            "50 DMA": 422.47,
-            "100 DMA": 434.8,
-            "200 DMA": 425.37,
-            "Dist from 200 DMA": "-0.02%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "IEX",
-            "Price (\u20b9)": 111.82,
-            "50 DMA": 108.64,
-            "100 DMA": 115.2,
-            "200 DMA": 119.16,
-            "Dist from 200 DMA": "-6.16%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "ENGINERSIN",
-            "Price (\u20b9)": 309.35,
-            "50 DMA": 292.08,
-            "100 DMA": 271.69,
-            "200 DMA": 248.07,
-            "Dist from 200 DMA": "24.7%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "LICI",
-            "Price (\u20b9)": 404.75,
-            "50 DMA": 397.96,
-            "100 DMA": 404.9,
-            "200 DMA": 403.69,
-            "Dist from 200 DMA": "0.26%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "KOLTEPATIL",
-            "Price (\u20b9)": 476.1,
-            "50 DMA": 445.43,
-            "100 DMA": 439.7,
-            "200 DMA": 399.42,
-            "Dist from 200 DMA": "19.2%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "EIEL",
-            "Price (\u20b9)": 169.39,
-            "50 DMA": 172.95,
-            "100 DMA": 189.46,
-            "200 DMA": 189.61,
-            "Dist from 200 DMA": "-10.67%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "FEDERALBNK",
-            "Price (\u20b9)": 344.85,
-            "50 DMA": 345.66,
-            "100 DMA": 347.0,
-            "200 DMA": 321.06,
-            "Dist from 200 DMA": "7.41%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "UTKARSHBNK",
-            "Price (\u20b9)": 10.5,
-            "50 DMA": 12.1,
-            "100 DMA": 13.27,
-            "200 DMA": 13.4,
-            "Dist from 200 DMA": "-21.65%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "BSOFT",
-            "Price (\u20b9)": 289.7,
-            "50 DMA": 302.19,
-            "100 DMA": 297.58,
-            "200 DMA": 315.57,
-            "Dist from 200 DMA": "-8.2%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "NHPC",
-            "Price (\u20b9)": 77.17,
-            "50 DMA": 75.54,
-            "100 DMA": 76.34,
-            "200 DMA": 76.9,
-            "Dist from 200 DMA": "0.35%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "MANAPPURAM",
-            "Price (\u20b9)": 262.25,
-            "50 DMA": 295.54,
-            "100 DMA": 319.36,
-            "200 DMA": 307.12,
-            "Dist from 200 DMA": "-14.61%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "KITEX",
-            "Price (\u20b9)": 168.5,
-            "50 DMA": 131.8,
-            "100 DMA": 131.57,
-            "200 DMA": 146.95,
-            "Dist from 200 DMA": "14.66%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "BHEL",
-            "Price (\u20b9)": 431.7,
-            "50 DMA": 424.83,
-            "100 DMA": 422.09,
-            "200 DMA": 381.79,
-            "Dist from 200 DMA": "13.07%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "HUBTOWN",
-            "Price (\u20b9)": 236.53,
-            "50 DMA": 181.61,
-            "100 DMA": 183.67,
-            "200 DMA": 194.02,
-            "Dist from 200 DMA": "21.91%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "PAISALO",
-            "Price (\u20b9)": 74.0,
-            "50 DMA": 77.18,
-            "100 DMA": 75.85,
-            "200 DMA": 62.12,
-            "Dist from 200 DMA": "19.13%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "APOLLO",
-            "Price (\u20b9)": 436.4,
-            "50 DMA": 424.04,
-            "100 DMA": 408.1,
-            "200 DMA": 360.69,
-            "Dist from 200 DMA": "20.99%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "GMRAIRPORT",
-            "Price (\u20b9)": 95.69,
-            "50 DMA": 95.42,
-            "100 DMA": 98.33,
-            "200 DMA": 98.98,
-            "Dist from 200 DMA": "-3.32%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "ANGELONE",
-            "Price (\u20b9)": 386.25,
-            "50 DMA": 327.14,
-            "100 DMA": 311.03,
-            "200 DMA": 303.05,
-            "Dist from 200 DMA": "27.45%",
+            "Price (\u20b9)": 947.8,
+            "50 DMA": 866.3,
+            "100 DMA": 828.34,
+            "200 DMA": 760.7,
+            "Dist from 200 DMA": "24.6%",
             "CAR Signal": "Short History"
         },
         {
             "Symbol": "PFOCUS",
-            "Price (\u20b9)": 235.69,
-            "50 DMA": 269.73,
-            "100 DMA": 284.9,
-            "200 DMA": 278.89,
-            "Dist from 200 DMA": "-15.49%",
+            "Price (\u20b9)": 231.37,
+            "50 DMA": 271.32,
+            "100 DMA": 285.44,
+            "200 DMA": 279.08,
+            "Dist from 200 DMA": "-17.1%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "MIDHANI",
-            "Price (\u20b9)": 393.1,
-            "50 DMA": 398.76,
-            "100 DMA": 407.79,
-            "200 DMA": 393.57,
-            "Dist from 200 DMA": "-0.12%",
+            "Symbol": "APOLLOTYRE",
+            "Price (\u20b9)": 435.7,
+            "50 DMA": 409.57,
+            "100 DMA": 419.04,
+            "200 DMA": 418.91,
+            "Dist from 200 DMA": "4.01%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "DCXINDIA",
-            "Price (\u20b9)": 157.3,
-            "50 DMA": 148.48,
-            "100 DMA": 161.09,
-            "200 DMA": 175.38,
-            "Dist from 200 DMA": "-10.31%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "NBCC",
-            "Price (\u20b9)": 73.85,
-            "50 DMA": 75.44,
-            "100 DMA": 81.89,
-            "200 DMA": 87.98,
-            "Dist from 200 DMA": "-16.07%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "MGEL",
-            "Price (\u20b9)": 19.9,
-            "50 DMA": 17.57,
-            "100 DMA": 16.43,
-            "200 DMA": 15.0,
-            "Dist from 200 DMA": "32.66%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "EXIDEIND",
-            "Price (\u20b9)": 387.6,
-            "50 DMA": 378.09,
-            "100 DMA": 410.8,
-            "200 DMA": 382.2,
-            "Dist from 200 DMA": "1.41%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "ELECON",
-            "Price (\u20b9)": 438.5,
-            "50 DMA": 442.0,
-            "100 DMA": 436.63,
-            "200 DMA": 453.79,
-            "Dist from 200 DMA": "-3.37%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "ARIS",
-            "Price (\u20b9)": 202.25,
-            "50 DMA": 157.53,
-            "100 DMA": 144.99,
-            "200 DMA": 130.97,
-            "Dist from 200 DMA": "54.42%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "NYKAA",
-            "Price (\u20b9)": 372.25,
-            "50 DMA": 349.28,
-            "100 DMA": 341.02,
-            "200 DMA": 306.46,
-            "Dist from 200 DMA": "21.47%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "SPAL",
-            "Price (\u20b9)": 199.2,
-            "50 DMA": 184.12,
-            "100 DMA": 191.57,
-            "200 DMA": 178.45,
-            "Dist from 200 DMA": "11.63%",
+            "Symbol": "PWL",
+            "Price (\u20b9)": 146.13,
+            "50 DMA": 132.96,
+            "100 DMA": 129.72,
+            "200 DMA": 118.17,
+            "Dist from 200 DMA": "23.66%",
             "CAR Signal": "BUY (CAR Rising)"
         },
         {
-            "Symbol": "SHRIRAMFIN",
-            "Price (\u20b9)": 901.9,
-            "50 DMA": 927.2,
-            "100 DMA": 990.98,
-            "200 DMA": 983.8,
-            "Dist from 200 DMA": "-8.32%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "TRITURBINE",
-            "Price (\u20b9)": 461.9,
-            "50 DMA": 485.45,
-            "100 DMA": 535.22,
-            "200 DMA": 553.47,
-            "Dist from 200 DMA": "-16.54%",
+            "Symbol": "EASEMYTRIP",
+            "Price (\u20b9)": 5.87,
+            "50 DMA": 5.9,
+            "100 DMA": 6.08,
+            "200 DMA": 6.84,
+            "Dist from 200 DMA": "-14.12%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
             "Symbol": "PFC",
-            "Price (\u20b9)": 318.45,
-            "50 DMA": 324.55,
-            "100 DMA": 345.92,
-            "200 DMA": 379.26,
-            "Dist from 200 DMA": "-16.03%",
+            "Price (\u20b9)": 319.05,
+            "50 DMA": 324.7,
+            "100 DMA": 346.65,
+            "200 DMA": 379.65,
+            "Dist from 200 DMA": "-15.96%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "NATIONALUM",
-            "Price (\u20b9)": 295.1,
-            "50 DMA": 313.99,
-            "100 DMA": 339.1,
-            "200 DMA": 359.44,
-            "Dist from 200 DMA": "-17.9%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "BDL",
-            "Price (\u20b9)": 1136.1,
-            "50 DMA": 1072.72,
-            "100 DMA": 1167.19,
-            "200 DMA": 1236.15,
-            "Dist from 200 DMA": "-8.09%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "LLOYDSENGG",
-            "Price (\u20b9)": 81.44,
-            "50 DMA": 87.76,
-            "100 DMA": 87.96,
-            "200 DMA": 75.27,
-            "Dist from 200 DMA": "8.19%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "CROMPTON",
-            "Price (\u20b9)": 201.67,
-            "50 DMA": 206.78,
-            "100 DMA": 224.18,
-            "200 DMA": 242.19,
-            "Dist from 200 DMA": "-16.73%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "HINDCOPPER",
-            "Price (\u20b9)": 394.8,
-            "50 DMA": 429.6,
-            "100 DMA": 472.73,
-            "200 DMA": 499.58,
-            "Dist from 200 DMA": "-20.97%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "HPL",
-            "Price (\u20b9)": 315.48,
-            "50 DMA": 251.56,
-            "100 DMA": 282.23,
-            "200 DMA": 312.24,
-            "Dist from 200 DMA": "1.04%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "MSUMI",
-            "Price (\u20b9)": 41.14,
-            "50 DMA": 37.72,
-            "100 DMA": 38.05,
-            "200 DMA": 38.59,
-            "Dist from 200 DMA": "6.59%",
+            "Symbol": "HUBTOWN",
+            "Price (\u20b9)": 238.11,
+            "50 DMA": 181.64,
+            "100 DMA": 183.68,
+            "200 DMA": 194.03,
+            "Dist from 200 DMA": "22.72%",
             "CAR Signal": "BUY (CAR Rising)"
         },
         {
-            "Symbol": "J&KBANK",
-            "Price (\u20b9)": 144.19,
-            "50 DMA": 137.75,
-            "100 DMA": 146.02,
-            "200 DMA": 141.75,
-            "Dist from 200 DMA": "1.72%",
+            "Symbol": "EPACKPEB",
+            "Price (\u20b9)": 220.29,
+            "50 DMA": 220.74,
+            "100 DMA": 230.19,
+            "200 DMA": 214.5,
+            "Dist from 200 DMA": "2.7%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "ORCHASP",
-            "Price (\u20b9)": 2.17,
-            "50 DMA": 1.25,
-            "100 DMA": 1.36,
-            "200 DMA": 1.71,
-            "Dist from 200 DMA": "26.63%",
+            "Symbol": "IBULLSLTD",
+            "Price (\u20b9)": 28.26,
+            "50 DMA": 30.92,
+            "100 DMA": 29.33,
+            "200 DMA": 23.76,
+            "Dist from 200 DMA": "18.95%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "YATRA",
-            "Price (\u20b9)": 95.98,
-            "50 DMA": 87.73,
-            "100 DMA": 98.92,
-            "200 DMA": 103.57,
-            "Dist from 200 DMA": "-7.33%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "AKSHAR",
-            "Price (\u20b9)": 0.48,
-            "50 DMA": 0.43,
-            "100 DMA": 0.42,
-            "200 DMA": 0.44,
-            "Dist from 200 DMA": "10.15%",
+            "Symbol": "CDSL",
+            "Price (\u20b9)": 1433.9,
+            "50 DMA": 1337.85,
+            "100 DMA": 1348.05,
+            "200 DMA": 1303.69,
+            "Dist from 200 DMA": "9.99%",
             "CAR Signal": "BUY (CAR Rising)"
         },
         {
-            "Symbol": "MITTAL",
-            "Price (\u20b9)": 0.88,
-            "50 DMA": 0.7,
-            "100 DMA": 0.78,
-            "200 DMA": 0.86,
-            "Dist from 200 DMA": "1.94%",
+            "Symbol": "GROWWSLVR",
+            "Price (\u20b9)": 15.24,
+            "50 DMA": 18.07,
+            "100 DMA": 20.21,
+            "200 DMA": 22.05,
+            "Dist from 200 DMA": "-30.87%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "HCLTECH",
-            "Price (\u20b9)": 1537.1,
-            "50 DMA": 1376.73,
-            "100 DMA": 1332.32,
-            "200 DMA": 1275.45,
-            "Dist from 200 DMA": "20.51%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "CUB",
-            "Price (\u20b9)": 205.29,
-            "50 DMA": 225.32,
-            "100 DMA": 223.71,
-            "200 DMA": 209.85,
-            "Dist from 200 DMA": "-2.18%",
+            "Symbol": "FCL",
+            "Price (\u20b9)": 46.85,
+            "50 DMA": 50.89,
+            "100 DMA": 49.06,
+            "200 DMA": 39.45,
+            "Dist from 200 DMA": "18.77%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "KARURVYSYA",
-            "Price (\u20b9)": 319.2,
-            "50 DMA": 352.57,
-            "100 DMA": 344.48,
-            "200 DMA": 318.24,
-            "Dist from 200 DMA": "0.3%",
+            "Symbol": "APOLLO",
+            "Price (\u20b9)": 443.05,
+            "50 DMA": 423.48,
+            "100 DMA": 407.71,
+            "200 DMA": 359.66,
+            "Dist from 200 DMA": "23.18%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "HINDALCO",
-            "Price (\u20b9)": 906.55,
-            "50 DMA": 916.18,
-            "100 DMA": 960.2,
-            "200 DMA": 975.13,
-            "Dist from 200 DMA": "-7.03%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "LTF",
-            "Price (\u20b9)": 265.65,
-            "50 DMA": 264.58,
-            "100 DMA": 287.35,
-            "200 DMA": 284.65,
-            "Dist from 200 DMA": "-6.68%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "PINELABS",
-            "Price (\u20b9)": 166.29,
-            "50 DMA": 165.51,
-            "100 DMA": 165.12,
-            "200 DMA": 166.3,
-            "Dist from 200 DMA": "-0.01%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "VBL",
-            "Price (\u20b9)": 417.05,
-            "50 DMA": 426.16,
-            "100 DMA": 428.44,
-            "200 DMA": 452.28,
-            "Dist from 200 DMA": "-7.79%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "URBANCO",
-            "Price (\u20b9)": 191.13,
-            "50 DMA": 164.86,
-            "100 DMA": 159.5,
-            "200 DMA": 142.65,
-            "Dist from 200 DMA": "33.98%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "IIFL",
-            "Price (\u20b9)": 539.0,
-            "50 DMA": 587.35,
-            "100 DMA": 602.3,
-            "200 DMA": 543.55,
-            "Dist from 200 DMA": "-0.84%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "BAJAJHIND",
-            "Price (\u20b9)": 17.76,
-            "50 DMA": 18.71,
-            "100 DMA": 19.14,
-            "200 DMA": 18.49,
-            "Dist from 200 DMA": "-3.96%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "ABFRL",
-            "Price (\u20b9)": 36.74,
-            "50 DMA": 40.62,
-            "100 DMA": 47.58,
-            "200 DMA": 54.83,
-            "Dist from 200 DMA": "-33.0%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "VIKASLIFE",
-            "Price (\u20b9)": 1.12,
-            "50 DMA": 1.16,
-            "100 DMA": 1.21,
-            "200 DMA": 1.34,
-            "Dist from 200 DMA": "-16.14%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "SAMHI",
-            "Price (\u20b9)": 159.98,
-            "50 DMA": 154.29,
-            "100 DMA": 158.79,
-            "200 DMA": 159.32,
-            "Dist from 200 DMA": "0.41%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "ROTO",
-            "Price (\u20b9)": 75.22,
-            "50 DMA": 65.25,
-            "100 DMA": 65.38,
-            "200 DMA": 62.7,
-            "Dist from 200 DMA": "19.98%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "ZEEL",
-            "Price (\u20b9)": 66.74,
-            "50 DMA": 69.63,
-            "100 DMA": 81.68,
-            "200 DMA": 85.44,
-            "Dist from 200 DMA": "-21.89%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "AXISBANK",
-            "Price (\u20b9)": 1458.5,
-            "50 DMA": 1310.65,
-            "100 DMA": 1276.66,
-            "200 DMA": 1289.8,
-            "Dist from 200 DMA": "13.08%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "NETWORK18",
-            "Price (\u20b9)": 23.73,
-            "50 DMA": 25.31,
-            "100 DMA": 26.85,
-            "200 DMA": 29.71,
-            "Dist from 200 DMA": "-20.14%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "BSE",
-            "Price (\u20b9)": 4106.5,
-            "50 DMA": 3642.81,
-            "100 DMA": 3518.65,
-            "200 DMA": 3512.85,
-            "Dist from 200 DMA": "16.9%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "TCS",
-            "Price (\u20b9)": 2650.0,
-            "50 DMA": 2421.07,
-            "100 DMA": 2347.93,
-            "200 DMA": 2328.59,
-            "Dist from 200 DMA": "13.8%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "BAJFINANCE",
-            "Price (\u20b9)": 1088.5,
-            "50 DMA": 1021.46,
-            "100 DMA": 1043.69,
-            "200 DMA": 986.84,
-            "Dist from 200 DMA": "10.3%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "TATAPOWER",
-            "Price (\u20b9)": 327.25,
-            "50 DMA": 342.57,
-            "100 DMA": 357.11,
-            "200 DMA": 377.97,
-            "Dist from 200 DMA": "-13.42%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "SHRADHA",
-            "Price (\u20b9)": 24.54,
-            "50 DMA": 27.14,
-            "100 DMA": 29.86,
-            "200 DMA": 32.27,
-            "Dist from 200 DMA": "-23.95%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "POLICYBZR",
-            "Price (\u20b9)": 1226.8,
-            "50 DMA": 1066.16,
-            "100 DMA": 1379.29,
-            "200 DMA": 1479.69,
-            "Dist from 200 DMA": "-17.09%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "HMAAGRO",
-            "Price (\u20b9)": 39.25,
-            "50 DMA": 30.08,
-            "100 DMA": 25.93,
-            "200 DMA": 24.82,
-            "Dist from 200 DMA": "58.12%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "SBICARD",
-            "Price (\u20b9)": 556.35,
-            "50 DMA": 564.68,
-            "100 DMA": 604.54,
-            "200 DMA": 629.88,
-            "Dist from 200 DMA": "-11.67%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "KPITTECH",
-            "Price (\u20b9)": 560.6,
-            "50 DMA": 527.27,
-            "100 DMA": 553.17,
-            "200 DMA": 628.49,
-            "Dist from 200 DMA": "-10.8%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "MARICO",
-            "Price (\u20b9)": 937.95,
-            "50 DMA": 857.11,
-            "100 DMA": 849.0,
-            "200 DMA": 822.19,
-            "Dist from 200 DMA": "14.08%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "ADANIGREEN",
-            "Price (\u20b9)": 1157.7,
-            "50 DMA": 1306.5,
-            "100 DMA": 1319.95,
-            "200 DMA": 1278.03,
-            "Dist from 200 DMA": "-9.42%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "SWANCORP",
-            "Price (\u20b9)": 260.1,
-            "50 DMA": 247.05,
-            "100 DMA": 273.78,
-            "200 DMA": 303.07,
-            "Dist from 200 DMA": "-14.18%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "CGPOWER",
-            "Price (\u20b9)": 785.4,
-            "50 DMA": 825.75,
-            "100 DMA": 854.5,
-            "200 DMA": 837.4,
-            "Dist from 200 DMA": "-6.21%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "LENSKART",
-            "Price (\u20b9)": 709.5,
-            "50 DMA": 694.36,
-            "100 DMA": 661.64,
-            "200 DMA": 587.01,
-            "Dist from 200 DMA": "20.87%",
+            "Symbol": "BIOCON",
+            "Price (\u20b9)": 401.3,
+            "50 DMA": 360.21,
+            "100 DMA": 386.25,
+            "200 DMA": 389.93,
+            "Dist from 200 DMA": "2.92%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
             "Symbol": "HINDZINC",
-            "Price (\u20b9)": 533.3,
-            "50 DMA": 539.76,
-            "100 DMA": 557.79,
-            "200 DMA": 564.55,
-            "Dist from 200 DMA": "-5.53%",
+            "Price (\u20b9)": 541.0,
+            "50 DMA": 540.56,
+            "100 DMA": 557.64,
+            "200 DMA": 564.73,
+            "Dist from 200 DMA": "-4.2%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "HINDUNILVR",
-            "Price (\u20b9)": 2197.6,
-            "50 DMA": 1964.9,
-            "100 DMA": 1989.38,
-            "200 DMA": 2074.61,
-            "Dist from 200 DMA": "5.93%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "BCG",
-            "Price (\u20b9)": 8.22,
-            "50 DMA": 8.74,
-            "100 DMA": 9.11,
-            "200 DMA": 9.49,
-            "Dist from 200 DMA": "-13.36%",
+            "Symbol": "HMAAGRO",
+            "Price (\u20b9)": 39.49,
+            "50 DMA": 29.78,
+            "100 DMA": 25.75,
+            "200 DMA": 24.76,
+            "Dist from 200 DMA": "59.47%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "FISCHER",
-            "Price (\u20b9)": 23.07,
-            "50 DMA": 26.58,
-            "100 DMA": 31.67,
-            "200 DMA": 34.45,
-            "Dist from 200 DMA": "-33.03%",
+            "Symbol": "YATRA",
+            "Price (\u20b9)": 95.9,
+            "50 DMA": 87.84,
+            "100 DMA": 99.05,
+            "200 DMA": 103.87,
+            "Dist from 200 DMA": "-7.67%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "RHETAN",
-            "Price (\u20b9)": 12.53,
-            "50 DMA": 14.4,
-            "100 DMA": 19.55,
-            "200 DMA": 23.28,
-            "Dist from 200 DMA": "-46.17%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "IREDA",
-            "Price (\u20b9)": 118.42,
-            "50 DMA": 113.7,
-            "100 DMA": 114.62,
-            "200 DMA": 119.21,
-            "Dist from 200 DMA": "-0.66%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "RESPONIND",
-            "Price (\u20b9)": 131.11,
-            "50 DMA": 143.9,
-            "100 DMA": 153.92,
-            "200 DMA": 162.2,
-            "Dist from 200 DMA": "-19.17%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "HBLENGINE",
-            "Price (\u20b9)": 738.7,
-            "50 DMA": 773.12,
-            "100 DMA": 742.27,
-            "200 DMA": 747.07,
-            "Dist from 200 DMA": "-1.12%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "LLOYDSENT",
-            "Price (\u20b9)": 58.4,
-            "50 DMA": 65.53,
-            "100 DMA": 70.66,
-            "200 DMA": 67.12,
-            "Dist from 200 DMA": "-12.99%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "HDFCLIFE",
-            "Price (\u20b9)": 585.05,
-            "50 DMA": 558.04,
-            "100 DMA": 551.05,
-            "200 DMA": 580.52,
-            "Dist from 200 DMA": "0.78%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "CESC",
-            "Price (\u20b9)": 124.41,
-            "50 DMA": 128.78,
-            "100 DMA": 140.42,
-            "200 DMA": 151.3,
-            "Dist from 200 DMA": "-17.77%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "IRCON",
-            "Price (\u20b9)": 107.26,
-            "50 DMA": 106.26,
-            "100 DMA": 113.3,
-            "200 DMA": 125.43,
-            "Dist from 200 DMA": "-14.48%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "DIACABS",
-            "Price (\u20b9)": 408.65,
-            "50 DMA": 362.8,
-            "100 DMA": 352.39,
-            "200 DMA": 261.86,
-            "Dist from 200 DMA": "56.06%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "COFORGE",
-            "Price (\u20b9)": 2248.0,
-            "50 DMA": 2009.06,
-            "100 DMA": 1900.67,
-            "200 DMA": 1605.88,
-            "Dist from 200 DMA": "39.99%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "TDPOWERSYS",
-            "Price (\u20b9)": 646.15,
-            "50 DMA": 692.69,
-            "100 DMA": 691.61,
-            "200 DMA": 614.16,
-            "Dist from 200 DMA": "5.21%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "MPHASIS",
-            "Price (\u20b9)": 2412.2,
-            "50 DMA": 2433.16,
-            "100 DMA": 2411.6,
-            "200 DMA": 2306.84,
-            "Dist from 200 DMA": "4.57%",
-            "CAR Signal": "BUY (CAR Rising)"
-        },
-        {
-            "Symbol": "NSLNISP",
-            "Price (\u20b9)": 36.65,
-            "50 DMA": 39.17,
-            "100 DMA": 41.18,
-            "200 DMA": 41.69,
-            "Dist from 200 DMA": "-12.09%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "UPL",
-            "Price (\u20b9)": 545.6,
-            "50 DMA": 537.53,
-            "100 DMA": 557.53,
-            "200 DMA": 589.65,
-            "Dist from 200 DMA": "-7.47%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "EMBDL",
-            "Price (\u20b9)": 48.63,
-            "50 DMA": 52.27,
-            "100 DMA": 56.48,
-            "200 DMA": 56.91,
-            "Dist from 200 DMA": "-14.55%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "ALLCARGO",
-            "Price (\u20b9)": 8.9,
-            "50 DMA": 9.72,
-            "100 DMA": 10.09,
-            "200 DMA": 9.33,
-            "Dist from 200 DMA": "-4.64%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "PETRONET",
-            "Price (\u20b9)": 340.4,
-            "50 DMA": 308.27,
-            "100 DMA": 293.29,
-            "200 DMA": 281.25,
-            "Dist from 200 DMA": "21.03%",
-            "CAR Signal": "Short History"
-        },
-        {
-            "Symbol": "ADANIENSOL",
-            "Price (\u20b9)": 1325.3,
-            "50 DMA": 1361.74,
-            "100 DMA": 1445.96,
-            "200 DMA": 1374.95,
-            "Dist from 200 DMA": "-3.61%",
+            "Symbol": "UTKARSHBNK",
+            "Price (\u20b9)": 10.48,
+            "50 DMA": 12.16,
+            "100 DMA": 13.31,
+            "200 DMA": 13.42,
+            "Dist from 200 DMA": "-21.89%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
             "Symbol": "PAYTM",
-            "Price (\u20b9)": 1705.8,
-            "50 DMA": 1730.77,
-            "100 DMA": 1655.68,
-            "200 DMA": 1388.29,
-            "Dist from 200 DMA": "22.87%",
+            "Price (\u20b9)": 1703.8,
+            "50 DMA": 1729.37,
+            "100 DMA": 1652.1,
+            "200 DMA": 1385.61,
+            "Dist from 200 DMA": "22.96%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "NIITLTD",
-            "Price (\u20b9)": 75.2,
-            "50 DMA": 75.21,
-            "100 DMA": 85.08,
-            "200 DMA": 80.5,
-            "Dist from 200 DMA": "-6.58%",
+            "Symbol": "GREAVESCOT",
+            "Price (\u20b9)": 345.85,
+            "50 DMA": 244.96,
+            "100 DMA": 226.1,
+            "200 DMA": 199.14,
+            "Dist from 200 DMA": "73.67%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "BHARTIARTL",
+            "Price (\u20b9)": 2000.0,
+            "50 DMA": 1977.79,
+            "100 DMA": 1937.5,
+            "200 DMA": 1887.69,
+            "Dist from 200 DMA": "5.95%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "METAL",
-            "Price (\u20b9)": 11.77,
-            "50 DMA": 12.27,
-            "100 DMA": 12.7,
-            "200 DMA": 12.65,
-            "Dist from 200 DMA": "-6.99%",
+            "Symbol": "TMCV",
+            "Price (\u20b9)": 416.6,
+            "50 DMA": 422.62,
+            "100 DMA": 434.69,
+            "200 DMA": 425.66,
+            "Dist from 200 DMA": "-2.13%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "BELRISE",
-            "Price (\u20b9)": 234.76,
-            "50 DMA": 229.06,
-            "100 DMA": 232.81,
-            "200 DMA": 221.76,
-            "Dist from 200 DMA": "5.86%",
+            "Symbol": "ORCHASP",
+            "Price (\u20b9)": 1.98,
+            "50 DMA": 1.23,
+            "100 DMA": 1.36,
+            "200 DMA": 1.72,
+            "Dist from 200 DMA": "15.31%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "NYKAA",
+            "Price (\u20b9)": 370.1,
+            "50 DMA": 348.35,
+            "100 DMA": 340.52,
+            "200 DMA": 305.96,
+            "Dist from 200 DMA": "20.96%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "MRPL",
+            "Price (\u20b9)": 160.01,
+            "50 DMA": 171.37,
+            "100 DMA": 169.84,
+            "200 DMA": 168.0,
+            "Dist from 200 DMA": "-4.76%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "DELTACORP",
+            "Price (\u20b9)": 80.26,
+            "50 DMA": 78.15,
+            "100 DMA": 69.41,
+            "200 DMA": 66.67,
+            "Dist from 200 DMA": "20.38%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "BAJAJHIND",
+            "Price (\u20b9)": 17.87,
+            "50 DMA": 18.71,
+            "100 DMA": 19.14,
+            "200 DMA": 18.49,
+            "Dist from 200 DMA": "-3.36%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "BCG",
+            "Price (\u20b9)": 8.22,
+            "50 DMA": 8.76,
+            "100 DMA": 9.13,
+            "200 DMA": 9.51,
+            "Dist from 200 DMA": "-13.54%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "VIKASLIFE",
+            "Price (\u20b9)": 1.16,
+            "50 DMA": 1.16,
+            "100 DMA": 1.21,
+            "200 DMA": 1.34,
+            "Dist from 200 DMA": "-13.15%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "ABFRL",
+            "Price (\u20b9)": 37.4,
+            "50 DMA": 40.84,
+            "100 DMA": 47.79,
+            "200 DMA": 55.01,
+            "Dist from 200 DMA": "-32.01%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "SUBEXLTD",
+            "Price (\u20b9)": 20.17,
+            "50 DMA": 18.37,
+            "100 DMA": 17.32,
+            "200 DMA": 13.69,
+            "Dist from 200 DMA": "47.34%",
             "CAR Signal": "BUY (CAR Rising)"
         },
         {
-            "Symbol": "NARMADA",
-            "Price (\u20b9)": 10.17,
-            "50 DMA": 11.63,
-            "100 DMA": 13.29,
-            "200 DMA": 15.36,
-            "Dist from 200 DMA": "-33.8%",
+            "Symbol": "MANAPPURAM",
+            "Price (\u20b9)": 265.5,
+            "50 DMA": 296.53,
+            "100 DMA": 319.97,
+            "200 DMA": 307.33,
+            "Dist from 200 DMA": "-13.61%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "FILATEX",
+            "Price (\u20b9)": 115.3,
+            "50 DMA": 105.2,
+            "100 DMA": 93.21,
+            "200 DMA": 69.98,
+            "Dist from 200 DMA": "64.77%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "HIMATSEIDE",
+            "Price (\u20b9)": 70.52,
+            "50 DMA": 59.51,
+            "100 DMA": 66.46,
+            "200 DMA": 75.88,
+            "Dist from 200 DMA": "-7.07%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "TTML",
+            "Price (\u20b9)": 32.2,
+            "50 DMA": 35.11,
+            "100 DMA": 36.54,
+            "200 DMA": 39.1,
+            "Dist from 200 DMA": "-17.64%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "MITTAL",
+            "Price (\u20b9)": 0.82,
+            "50 DMA": 0.69,
+            "100 DMA": 0.78,
+            "200 DMA": 0.86,
+            "Dist from 200 DMA": "-5.08%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "HINDALCO",
+            "Price (\u20b9)": 910.4,
+            "50 DMA": 916.26,
+            "100 DMA": 960.24,
+            "200 DMA": 975.15,
+            "Dist from 200 DMA": "-6.64%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "RVNL",
+            "Price (\u20b9)": 188.2,
+            "50 DMA": 191.77,
+            "100 DMA": 205.1,
+            "200 DMA": 236.4,
+            "Dist from 200 DMA": "-20.39%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "PVTBANKADD",
+            "Price (\u20b9)": 32.38,
+            "50 DMA": 29.43,
+            "100 DMA": 28.67,
+            "200 DMA": 28.01,
+            "Dist from 200 DMA": "15.61%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "PINELABS",
+            "Price (\u20b9)": 165.95,
+            "50 DMA": 165.64,
+            "100 DMA": 164.99,
+            "200 DMA": 166.48,
+            "Dist from 200 DMA": "-0.32%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "APTUS",
+            "Price (\u20b9)": 171.03,
+            "50 DMA": 196.9,
+            "100 DMA": 227.07,
+            "200 DMA": 237.2,
+            "Dist from 200 DMA": "-27.9%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "ALLCARGO",
+            "Price (\u20b9)": 8.8,
+            "50 DMA": 9.72,
+            "100 DMA": 10.09,
+            "200 DMA": 9.33,
+            "Dist from 200 DMA": "-5.71%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "TIMETECHNO",
+            "Price (\u20b9)": 196.85,
+            "50 DMA": 184.11,
+            "100 DMA": 188.21,
+            "200 DMA": 182.6,
+            "Dist from 200 DMA": "7.81%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "EMBDL",
+            "Price (\u20b9)": 48.73,
+            "50 DMA": 52.27,
+            "100 DMA": 56.48,
+            "200 DMA": 56.91,
+            "Dist from 200 DMA": "-14.37%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "BSE",
+            "Price (\u20b9)": 4039.0,
+            "50 DMA": 3622.63,
+            "100 DMA": 3513.4,
+            "200 DMA": 3505.99,
+            "Dist from 200 DMA": "15.2%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "DIACABS",
+            "Price (\u20b9)": 404.8,
+            "50 DMA": 361.41,
+            "100 DMA": 350.53,
+            "200 DMA": 260.5,
+            "Dist from 200 DMA": "55.39%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "BAJAJHFL",
+            "Price (\u20b9)": 77.9,
+            "50 DMA": 80.81,
+            "100 DMA": 82.75,
+            "200 DMA": 84.07,
+            "Dist from 200 DMA": "-7.34%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "IVALUE",
+            "Price (\u20b9)": 291.57,
+            "50 DMA": 225.76,
+            "100 DMA": 243.71,
+            "200 DMA": 246.12,
+            "Dist from 200 DMA": "18.47%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "PPLPHARMA",
+            "Price (\u20b9)": 256.67,
+            "50 DMA": 224.61,
+            "100 DMA": 215.2,
+            "200 DMA": 188.11,
+            "Dist from 200 DMA": "36.45%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "NATIONALUM",
+            "Price (\u20b9)": 301.1,
+            "50 DMA": 314.97,
+            "100 DMA": 339.49,
+            "200 DMA": 359.63,
+            "Dist from 200 DMA": "-16.28%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "ITCHOTELS",
+            "Price (\u20b9)": 202.65,
+            "50 DMA": 173.5,
+            "100 DMA": 168.04,
+            "200 DMA": 165.02,
+            "Dist from 200 DMA": "22.8%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "HDFCNIFBAN",
+            "Price (\u20b9)": 65.94,
+            "50 DMA": 60.35,
+            "100 DMA": 59.6,
+            "200 DMA": 58.6,
+            "Dist from 200 DMA": "12.53%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "VIKRAMSOLR",
+            "Price (\u20b9)": 156.29,
+            "50 DMA": 141.69,
+            "100 DMA": 156.61,
+            "200 DMA": 178.1,
+            "Dist from 200 DMA": "-12.25%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "TATAPOWER",
+            "Price (\u20b9)": 325.75,
+            "50 DMA": 343.26,
+            "100 DMA": 357.61,
+            "200 DMA": 378.22,
+            "Dist from 200 DMA": "-13.87%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "RAIN",
+            "Price (\u20b9)": 162.7,
+            "50 DMA": 187.84,
+            "100 DMA": 200.25,
+            "200 DMA": 177.0,
+            "Dist from 200 DMA": "-8.08%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "JMFINANCIL",
+            "Price (\u20b9)": 108.18,
+            "50 DMA": 113.33,
+            "100 DMA": 118.99,
+            "200 DMA": 122.09,
+            "Dist from 200 DMA": "-11.39%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "MARKSANS",
+            "Price (\u20b9)": 275.85,
+            "50 DMA": 302.4,
+            "100 DMA": 302.85,
+            "200 DMA": 255.65,
+            "Dist from 200 DMA": "7.9%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "ADANIGREEN",
+            "Price (\u20b9)": 1185.0,
+            "50 DMA": 1308.04,
+            "100 DMA": 1323.51,
+            "200 DMA": 1277.33,
+            "Dist from 200 DMA": "-7.23%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "IIFL",
+            "Price (\u20b9)": 533.65,
+            "50 DMA": 588.53,
+            "100 DMA": 602.46,
+            "200 DMA": 543.46,
+            "Dist from 200 DMA": "-1.8%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "IREDA",
+            "Price (\u20b9)": 120.48,
+            "50 DMA": 113.63,
+            "100 DMA": 114.64,
+            "200 DMA": 119.24,
+            "Dist from 200 DMA": "1.04%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "MOTISONS",
+            "Price (\u20b9)": 12.62,
+            "50 DMA": 15.05,
+            "100 DMA": 15.37,
+            "200 DMA": 14.42,
+            "Dist from 200 DMA": "-12.51%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "ALOKINDS",
+            "Price (\u20b9)": 7.96,
+            "50 DMA": 8.08,
+            "100 DMA": 9.09,
+            "200 DMA": 11.15,
+            "Dist from 200 DMA": "-28.61%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "DRREDDY",
+            "Price (\u20b9)": 1417.0,
+            "50 DMA": 1323.06,
+            "100 DMA": 1248.77,
+            "200 DMA": 1264.15,
+            "Dist from 200 DMA": "12.09%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "ADANIENT",
+            "Price (\u20b9)": 2512.7,
+            "50 DMA": 2665.56,
+            "100 DMA": 2840.38,
+            "200 DMA": 2675.42,
+            "Dist from 200 DMA": "-6.08%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "MTNL",
+            "Price (\u20b9)": 24.63,
+            "50 DMA": 24.15,
+            "100 DMA": 25.24,
+            "200 DMA": 27.2,
+            "Dist from 200 DMA": "-9.46%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "RAILTEL",
+            "Price (\u20b9)": 242.95,
+            "50 DMA": 244.7,
+            "100 DMA": 260.77,
+            "200 DMA": 282.88,
+            "Dist from 200 DMA": "-14.11%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "V2RETAIL",
+            "Price (\u20b9)": 143.6,
+            "50 DMA": 161.36,
+            "100 DMA": 190.08,
+            "200 DMA": 201.46,
+            "Dist from 200 DMA": "-28.72%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "TDPOWERSYS",
+            "Price (\u20b9)": 660.9,
+            "50 DMA": 694.19,
+            "100 DMA": 690.78,
+            "200 DMA": 613.1,
+            "Dist from 200 DMA": "7.8%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "TCS",
+            "Price (\u20b9)": 2670.1,
+            "50 DMA": 2409.27,
+            "100 DMA": 2344.0,
+            "200 DMA": 2328.6,
+            "Dist from 200 DMA": "14.67%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "CGPOWER",
+            "Price (\u20b9)": 803.9,
+            "50 DMA": 827.34,
+            "100 DMA": 855.7,
+            "200 DMA": 836.92,
+            "Dist from 200 DMA": "-3.95%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
             "Symbol": "INDHOTEL",
-            "Price (\u20b9)": 912.05,
-            "50 DMA": 830.2,
-            "100 DMA": 779.07,
-            "200 DMA": 719.65,
-            "Dist from 200 DMA": "26.74%",
+            "Price (\u20b9)": 903.85,
+            "50 DMA": 826.18,
+            "100 DMA": 777.23,
+            "200 DMA": 718.51,
+            "Dist from 200 DMA": "25.79%",
             "CAR Signal": "Short History"
         },
         {
-            "Symbol": "PPLPHARMA",
-            "Price (\u20b9)": 257.01,
-            "50 DMA": 224.62,
-            "100 DMA": 215.2,
-            "200 DMA": 188.11,
-            "Dist from 200 DMA": "36.63%",
+            "Symbol": "PETRONET",
+            "Price (\u20b9)": 345.5,
+            "50 DMA": 307.13,
+            "100 DMA": 292.56,
+            "200 DMA": 280.98,
+            "Dist from 200 DMA": "22.96%",
             "CAR Signal": "Short History"
         },
         {
-            "Symbol": "V2RETAIL",
-            "Price (\u20b9)": 141.34,
-            "50 DMA": 159.96,
-            "100 DMA": 189.29,
-            "200 DMA": 201.16,
-            "Dist from 200 DMA": "-29.74%",
+            "Symbol": "NITCO",
+            "Price (\u20b9)": 80.72,
+            "50 DMA": 79.67,
+            "100 DMA": 88.21,
+            "200 DMA": 90.1,
+            "Dist from 200 DMA": "-10.41%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "TENNIND",
-            "Price (\u20b9)": 494.05,
-            "50 DMA": 457.33,
-            "100 DMA": 497.07,
-            "200 DMA": 536.04,
-            "Dist from 200 DMA": "-7.83%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "BBOX",
-            "Price (\u20b9)": 1087.5,
-            "50 DMA": 885.11,
-            "100 DMA": 825.7,
-            "200 DMA": 782.6,
-            "Dist from 200 DMA": "38.96%",
+            "Symbol": "STYLEBAAZA",
+            "Price (\u20b9)": 585.1,
+            "50 DMA": 440.01,
+            "100 DMA": 397.63,
+            "200 DMA": 360.36,
+            "Dist from 200 DMA": "62.37%",
             "CAR Signal": "Short History"
         },
         {
-            "Symbol": "ANANTRAJ",
-            "Price (\u20b9)": 448.7,
-            "50 DMA": 487.88,
-            "100 DMA": 550.28,
-            "200 DMA": 530.55,
-            "Dist from 200 DMA": "-15.43%",
+            "Symbol": "DLF",
+            "Price (\u20b9)": 788.5,
+            "50 DMA": 723.39,
+            "100 DMA": 692.68,
+            "200 DMA": 639.3,
+            "Dist from 200 DMA": "23.34%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "AFCONS",
+            "Price (\u20b9)": 217.73,
+            "50 DMA": 227.06,
+            "100 DMA": 251.57,
+            "200 DMA": 279.81,
+            "Dist from 200 DMA": "-22.19%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
-            "Symbol": "ROLEXRINGS",
-            "Price (\u20b9)": 198.8,
-            "50 DMA": 185.5,
-            "100 DMA": 175.84,
-            "200 DMA": 156.82,
-            "Dist from 200 DMA": "26.77%",
+            "Symbol": "IEX",
+            "Price (\u20b9)": 112.68,
+            "50 DMA": 108.63,
+            "100 DMA": 115.31,
+            "200 DMA": 119.22,
+            "Dist from 200 DMA": "-5.49%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "PSB",
+            "Price (\u20b9)": 22.39,
+            "50 DMA": 20.85,
+            "100 DMA": 22.03,
+            "200 DMA": 23.04,
+            "Dist from 200 DMA": "-2.8%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "HCLTECH",
+            "Price (\u20b9)": 1556.5,
+            "50 DMA": 1370.82,
+            "100 DMA": 1328.88,
+            "200 DMA": 1274.9,
+            "Dist from 200 DMA": "22.09%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "BSOFT",
+            "Price (\u20b9)": 295.0,
+            "50 DMA": 301.77,
+            "100 DMA": 297.54,
+            "200 DMA": 316.0,
+            "Dist from 200 DMA": "-6.65%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "ABCAPITAL",
+            "Price (\u20b9)": 409.3,
+            "50 DMA": 391.46,
+            "100 DMA": 397.07,
+            "200 DMA": 374.15,
+            "Dist from 200 DMA": "9.4%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "SADHNANIQ",
+            "Price (\u20b9)": 2.55,
+            "50 DMA": 2.4,
+            "100 DMA": 2.63,
+            "200 DMA": 2.43,
+            "Dist from 200 DMA": "5.01%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "NETWORK18",
+            "Price (\u20b9)": 23.92,
+            "50 DMA": 25.36,
+            "100 DMA": 26.91,
+            "200 DMA": 29.78,
+            "Dist from 200 DMA": "-19.68%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "ARFIN",
+            "Price (\u20b9)": 118.05,
+            "50 DMA": 97.23,
+            "100 DMA": 92.11,
+            "200 DMA": 89.26,
+            "Dist from 200 DMA": "32.26%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "IDBI",
+            "Price (\u20b9)": 76.0,
+            "50 DMA": 80.13,
+            "100 DMA": 82.65,
+            "200 DMA": 82.25,
+            "Dist from 200 DMA": "-7.6%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "LENSKART",
+            "Price (\u20b9)": 714.55,
+            "50 DMA": 693.27,
+            "100 DMA": 659.92,
+            "200 DMA": 585.86,
+            "Dist from 200 DMA": "21.97%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "NSLNISP",
+            "Price (\u20b9)": 36.61,
+            "50 DMA": 39.27,
+            "100 DMA": 41.24,
+            "200 DMA": 41.71,
+            "Dist from 200 DMA": "-12.22%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "BHARATCOAL",
+            "Price (\u20b9)": 30.05,
+            "50 DMA": 31.08,
+            "100 DMA": 32.48,
+            "200 DMA": 34.11,
+            "Dist from 200 DMA": "-11.91%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "SAPPHIRE",
+            "Price (\u20b9)": 202.12,
+            "50 DMA": 203.85,
+            "100 DMA": 211.37,
+            "200 DMA": 195.92,
+            "Dist from 200 DMA": "3.16%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "MAXHEALTH",
+            "Price (\u20b9)": 1064.0,
+            "50 DMA": 952.1,
+            "100 DMA": 997.85,
+            "200 DMA": 1013.62,
+            "Dist from 200 DMA": "4.97%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "HINDCOPPER",
+            "Price (\u20b9)": 399.1,
+            "50 DMA": 431.29,
+            "100 DMA": 473.62,
+            "200 DMA": 500.35,
+            "Dist from 200 DMA": "-20.24%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "MARICO",
+            "Price (\u20b9)": 938.5,
+            "50 DMA": 854.62,
+            "100 DMA": 848.02,
+            "200 DMA": 821.36,
+            "Dist from 200 DMA": "14.26%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "M&M",
+            "Price (\u20b9)": 3406.0,
+            "50 DMA": 3125.95,
+            "100 DMA": 3194.02,
+            "200 DMA": 3157.92,
+            "Dist from 200 DMA": "7.86%",
+            "CAR Signal": "BUY (CAR Rising)"
+        },
+        {
+            "Symbol": "LTF",
+            "Price (\u20b9)": 264.35,
+            "50 DMA": 264.89,
+            "100 DMA": 287.79,
+            "200 DMA": 284.8,
+            "Dist from 200 DMA": "-7.18%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "ASIANTILES",
+            "Price (\u20b9)": 39.35,
+            "50 DMA": 45.21,
+            "100 DMA": 47.91,
+            "200 DMA": 54.97,
+            "Dist from 200 DMA": "-28.42%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "DAVANGERE",
+            "Price (\u20b9)": 1.89,
+            "50 DMA": 2.05,
+            "100 DMA": 2.37,
+            "200 DMA": 3.08,
+            "Dist from 200 DMA": "-38.61%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "COFORGE",
+            "Price (\u20b9)": 2235.0,
+            "50 DMA": 1999.56,
+            "100 DMA": 1893.23,
+            "200 DMA": 1601.52,
+            "Dist from 200 DMA": "39.55%",
+            "CAR Signal": "Short History"
+        },
+        {
+            "Symbol": "PNCINFRA",
+            "Price (\u20b9)": 116.3,
+            "50 DMA": 130.84,
+            "100 DMA": 165.74,
+            "200 DMA": 187.35,
+            "Dist from 200 DMA": "-37.92%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "JUBLFOOD",
+            "Price (\u20b9)": 405.05,
+            "50 DMA": 428.23,
+            "100 DMA": 451.39,
+            "200 DMA": 452.87,
+            "Dist from 200 DMA": "-10.56%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "HDFCLIFE",
+            "Price (\u20b9)": 580.75,
+            "50 DMA": 557.95,
+            "100 DMA": 551.01,
+            "200 DMA": 580.5,
+            "Dist from 200 DMA": "0.04%",
+            "CAR Signal": "AVOID (CAR Falling)"
+        },
+        {
+            "Symbol": "VBL",
+            "Price (\u20b9)": 421.7,
+            "50 DMA": 426.4,
+            "100 DMA": 428.89,
+            "200 DMA": 452.47,
+            "Dist from 200 DMA": "-6.8%",
             "CAR Signal": "AVOID (CAR Falling)"
         },
         {
             "Symbol": "RECLTD",
-            "Price (\u20b9)": 288.5,
-            "50 DMA": 295.63,
-            "100 DMA": 312.7,
-            "200 DMA": 325.38,
-            "Dist from 200 DMA": "-11.33%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "INDUSTOWER",
-            "Price (\u20b9)": 372.8,
-            "50 DMA": 382.07,
-            "100 DMA": 379.62,
-            "200 DMA": 393.3,
-            "Dist from 200 DMA": "-5.21%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "NCC",
-            "Price (\u20b9)": 121.25,
-            "50 DMA": 125.66,
-            "100 DMA": 133.38,
-            "200 DMA": 140.89,
-            "Dist from 200 DMA": "-13.94%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "LICHSGFIN",
-            "Price (\u20b9)": 572.8,
-            "50 DMA": 554.7,
-            "100 DMA": 541.67,
-            "200 DMA": 534.2,
-            "Dist from 200 DMA": "7.23%",
-            "CAR Signal": "AVOID (CAR Falling)"
-        },
-        {
-            "Symbol": "WEBELSOLAR",
-            "Price (\u20b9)": 72.4,
-            "50 DMA": 67.75,
-            "100 DMA": 75.84,
-            "200 DMA": 83.27,
-            "Dist from 200 DMA": "-13.06%",
+            "Price (\u20b9)": 290.75,
+            "50 DMA": 295.85,
+            "100 DMA": 313.27,
+            "200 DMA": 325.66,
+            "Dist from 200 DMA": "-10.72%",
             "CAR Signal": "AVOID (CAR Falling)"
         }
     ]
